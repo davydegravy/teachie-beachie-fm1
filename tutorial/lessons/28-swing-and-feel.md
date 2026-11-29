@@ -33,26 +33,26 @@
    - **Hint:** Tap [SEQ] again: / its pages take turns.
 9. **Card:** _Loud and soft / The hat is picked: / its hits are all soft. // [KNOB2], STEP: walks / along the boxes. / [KNOB4], LEVEL: how / hard that hit is.
    - **OCT+:** Next
-10. **Strip top:** [KNOB2] to the hat / on STEP 4, then / [KNOB4] to HARD.
-    - **Do:** turn KNOB 4 right 2
+10. **Strip top:** First: / [KNOB2] to STEP 4, / then [KNOB4]: HARD.
+    - **Do:** turn KNOB 2 right 3, turn KNOB 4 right 2
     - **Robot:** turn KNOB 2 right 3, turn KNOB 4 right 2
     - **Until:** drums has 1 hard notes or more
     - **Hint:** STEP is the 2nd dial / below, LEVEL the 4th.
     - **Page:** STEPS
-11. **Strip top:** [KNOB2] to the hat / on STEP 8, then / [KNOB4] to HARD.
-    - **Do:** turn KNOB 4 right 2
+11. **Strip top:** Ok, next: / [KNOB2] to STEP 8, / [KNOB4] to HARD.
+    - **Do:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Until:** drums has 2 hard notes or more
     - **Hint:** [KNOB2] until STEP / says 8. Then [KNOB4] / to HARD.
     - **Page:** STEPS
-12. **Strip top:** [KNOB2] to the hat / on STEP 12, then / [KNOB4] to HARD.
-    - **Do:** turn KNOB 4 right 2
+12. **Strip top:** Good, now: / [KNOB2] to STEP 12, / then [KNOB4]: HARD.
+    - **Do:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Until:** drums has 3 hard notes or more
     - **Hint:** [KNOB2] until STEP / says 12. Then [KNOB4] / to HARD.
     - **Page:** STEPS
-13. **Strip top:** [KNOB2] to the hat / on STEP 16, then / [KNOB4] to HARD.
-    - **Do:** turn KNOB 4 right 2
+13. **Strip top:** One more: / [KNOB2] to STEP 16, / [KNOB4] to HARD.
+    - **Do:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
     - **Until:** drums has 4 hard notes or more
     - **Hint:** [KNOB2] until STEP / says 16. Then [KNOB4] / to HARD.
@@ -124,4 +124,15 @@ longer the way. The swing half keeps its words. Shown whole ("Yes, all of it").
 - **The drum grid** as in lesson 6: `Tap [SEQ] until the / top says DRUMS.`
 - **The cheat sheet, seven lines with the icons:** `Pick a box: [KNOB2]. / Its LEVEL: [KNOB4].` ("Thats better").
   20 steps, were 18. "Yes, all of it."
+
+2026-11-29, on the real FM-1, the third round ("the knob not using the directional fill is really confusing it feels
+very broken"): [KNOB2]'s turn is back in each hit step's Do (3 clicks to STEP 4, then 4 to each next), so its frame
+fills a click at a time and is full when STEP reaches the hat's step; each step begins where the last one left STEP.
+Going past the step, the frame stays full (only STEP shows it); following the drum grid's STEP dial itself needs
+firmware. "Yes, keep it."
+Then the four strips' words ("It says knob2 to the hat. That is weird because its already on hat"; "the thing that is
+confusing is its hard to know we are going through new steps so by changing the top line you see that its going on
+to a new step"): `First: / [KNOB2] to STEP 4, / [KNOB4] to HARD.`, then `Ok, next:`, `Good, now:` and `One more:`
+for 8, 12 and 16, the course's author's own words; "then [KNOB4]: HARD." in the first and third, "[KNOB4] to
+HARD." in the others, so each step looks different from the one before ("put then in some steps and not others").
 

@@ -56,7 +56,7 @@
     - **Robot:** turn KNOB 1 right 1, tap box 8
 14. **Card:** SLOOP has 37 drum kits. // Each one has 16 sounds / of its own. // Your programmed beat / stays the same.
     - **OCT+:** Next
-15. **Strip:** Turn [PRESETS] one click. / A new drum kit.
+15. **Strip:** [PRESETS], one click: / a new drum kit.
     - **Do:** turn PRESETS right 1
     - **Until:** drums sound changed
 16. **Strip:** Try more drum kits. / [OCT+] on one you like.
@@ -137,3 +137,5 @@ The lesson's cards and strips in order, from the robot's run on the simulated FM
   "for the cheat sheet for lesson 4 should we add something about double tapping a black key?"
 - The white keys as drums wait for lesson 17 ("so we will delay talking about the white keys until the later
   session?"). 20 steps. "yes lets use this, this is great".
+
+2026-11-29, on the real FM-1, the third round: `[PRESETS], one click: / a new drum kit.` (it was `Turn [PRESETS] one click.`, which wrapped with the turn icon: "click is wrapping").

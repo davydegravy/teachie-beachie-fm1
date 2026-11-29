@@ -20,15 +20,15 @@
    - **OCT+:** Next
 5. **Strip:** Hold [GLO], tap [12]: / a fill.
    - **Do:** hold GLO, tap box 12
-6. **Card:** The fill plays for one / bar, then stops by itself. // Drop one in just / before a new part.
+6. **Card:** The fill plays for one / bar, then stops by itself. // It only plays: nothing / is written in the boxes. // Drop one in just / before a new part.
    - **OCT+:** Next
 7. **Strip:** Another fill: / hold [GLO], tap [12].
    - **Do:** hold GLO, tap box 12
-8. **Card:** A drum roll: one drum, / over and over, fast. / Drrrrrrr! // Hold [ARP], then hold / a white key to hear it.
+8. **Card:** A drum roll: one drum, / over and over, fast. / Drrrrrrr! // Hold [ARP], then hold / a white key to hear it. / It only plays, like the fill.
    - **OCT+:** Next
 9. **Strip:** Hold [ARP], hold [5]: / a hat roll.
    - **Do:** hold ARP, long box 5
-10. **Strip top:** Faster: hold [ARP], / turn [KNOB1].
+10. **Strip top:** Hold just [ARP] and / turn [KNOB1]: faster.
     - **Do:** hold ARP, turn KNOB 1 right 2
 11. **Strip:** Hear it: hold [ARP], / hold [5].
     - **Do:** hold ARP, long box 5
@@ -193,3 +193,4 @@ Shown whole ("Yes, all of it").
 - The cheat sheet: `_Fills and rolls / Fill: hold [GLO], tap [12]. / Roll: hold [ARP] + a key. / Faster: hold [ARP], /
   turn [KNOB1].`
 
+2026-11-29, on the real FM-1, the third round: `Hold just [ARP] and / turn [KNOB1]: faster.` ("do you need to hold arp [5] and the knob?": no); the fill's card says `It only plays: nothing / is written in the boxes.` and the roll's `It only plays, like the fill.` ("I thought I was doing it wrong because it wasn't writing to the boxes").

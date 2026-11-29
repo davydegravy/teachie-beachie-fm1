@@ -2118,6 +2118,8 @@ Notes as they come; nothing changed yet.
    the boxes"). Both only play (the roll is written only with REC on, which the lesson never uses).
    The fill card: `It only plays: nothing / is written in the boxes.` added as a thought of its own ("I like the
    suggestion for the fill card"). The roll card's last line, after "I don't like It writes no boxes either": `It only plays, like the fill.`
+4. **Lesson 28, [KNOB2]'s frame empty on the drum grid** ("really confusing it feels very broken"): its clicks given
+   back to the four hit steps' Do, so the frame fills to each step. Made the same day ("Yes, keep it").
 
 ## To do next
 
