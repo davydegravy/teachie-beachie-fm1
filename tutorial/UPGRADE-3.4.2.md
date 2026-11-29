@@ -1,7 +1,8 @@
 # Trial: Teachie Beachie on SLOOP 3.4.2
 
-A trial, not for `main`. It answers one question: what does it take to move Teachie Beachie from SLOOP 3.3.7 to
-SLOOP 3.4.2? Started on 2026-11-24. Nothing here is installed on an FM-1, merged into `main`, or published.
+Begun as a trial on 2026-11-24: what does it take to move Teachie Beachie from SLOOP 3.3.7 to SLOOP 3.4.2? It
+became the move itself: tried on the course's author's FM-1 over three rounds, and **merged into `main` and published
+on 2026-11-29** as Teachie Beachie 0.2 ("I'm good lets merge"). The record of how is below, as it was written.
 
 ## Where it is
 
