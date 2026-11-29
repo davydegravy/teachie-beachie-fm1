@@ -320,13 +320,13 @@ if "<script" in LESSONS + ONLY + js or "</script" in LESSONS + ONLY + js: sys.ex
 SIDE = [("course.png", "The course", "The card of the whole course: 30 lessons in 4 parts"),
         ("lesson-01.png", "Lesson 1: play", "Lesson 1: SLOOP's five tracks, with a strip of words across the bottom: SLOOP! Press PLAY."),
         ("lesson-03.png", "Lesson 3: drums", "Lesson 3: the drum grid, with the words: Hats on 3, 7, 11, 15: between the kicks."),
-        ("lesson-08.png", "Lesson 8: a bass line", "Lesson 8: the bass line on the piano roll, five notes in a row, with the words across the top: KNOB1 to step 16: 10."),
-        ("lesson-12.png", "Lesson 12: chords", "Lesson 12: the page where chords are switched on, with the words across the top: KNOB4: one click right. CHORD says TRIAD."),
-        ("lesson-13.png", "Lesson 13: piano roll", "Lesson 13: the piano roll, one note being made longer, with the words across the top: KNOB3 until LEN says 5.")]
-SHOTS = [("lesson-16.png", "Lesson 16: cheat sheet", "Lesson 16's last card, a cheat sheet: Patterns. Go to one: SAVE + its key. Save into one: SAVE + hold its key. A change not saved is gone when you switch."),
+        ("lesson-08.png", "Lesson 8: a bass line", "Lesson 8: the bass line on the piano roll, five notes in a row, with the words across the top: KNOB1, turned clockwise, to 16: 10."),
+        ("lesson-12.png", "Lesson 12: chords", "Lesson 12: the page where chords are switched on, with the words across the top: KNOB4, turned clockwise: one click. CHORD says TRIAD."),
+        ("lesson-13.png", "Lesson 13: piano roll", "Lesson 13: the piano roll, one note being made longer, with the words across the top: KNOB3, turned clockwise, to LEN 5.")]
+SHOTS = [("lesson-16.png", "Lesson 16: cheat sheet", "Lesson 16's last card, a cheat sheet: Patterns. Hold SAVE, then: tap a key: go there. Hold a key: save into it. A change not saved is gone when you switch."),
          ("lesson-20.png", "Lesson 20: a filter", "Lesson 20, a card: A filter is a DJ's favorite trick. Close it: the song sinks underwater. Open it: it bursts back to life."),
-         ("lesson-21.png", "Lesson 21: a sound", "Lesson 21: a sound's envelope drawn as a curve, with the words: KNOB1, ATK: up."),
-         ("lesson-22.png", "Lesson 22: wobble", "Lesson 22: a slow wave drawn across the screen, with the words: KNOB1, RATE: try it."),
+         ("lesson-21.png", "Lesson 21: a sound", "Lesson 21: a sound's envelope drawn as a curve, with the words: KNOB1, turned clockwise, ATK: far up. Keep playing keys."),
+         ("lesson-22.png", "Lesson 22: wobble", "Lesson 22: a slow wave drawn across the screen, with the words: KNOB1, turned clockwise, RATE: try it."),
          ("lesson-25.png", "Lesson 25: a song", "Lesson 25: the eight patterns on the screen while SAVE is held, a chain of 1, 2 and 3, with the words: Hold SAVE: 1, 2, 3. Then let go."),
          ("lesson-30.png", "Lesson 30: done", "The last card: Lesson 30, Done")]
 def shot(name): return base64.b64encode(open(os.path.join("assets", "shots", name), "rb").read()).decode()

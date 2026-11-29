@@ -42,7 +42,7 @@
     - **Do:** turn KNOB 1 right 2
     - **Page:** NOTES
     - **Keys:** silent
-11. **Strip top:** [KNOB3] until LEN says 5.
+11. **Strip top:** [KNOB3] to LEN 5.
     - **Do:** turn KNOB 3 right 3
     - **Until:** lead longest note above 4.5
     - **Page:** NOTES
@@ -121,3 +121,6 @@ a step waits for a note in a box): going to step 7 and lowering its note are one
 STEP stood, and a fast or wrong turn left the learner changing another note. Step 9 stays as it was (any longer note
 counts). Before the [EDIT], a check: `STEP says 13? / Then press [EDIT].`, as on the wrong step [EDIT] deletes
 another note. ("ok lets handle Lesson 13 now"; "Yes, all of it")
+
+2026-11-29: `[KNOB3] to LEN 5.` (was `[KNOB3] until LEN says 5.`, which wrapped with the turn icon; seen on the page's
+screen of this lesson). "Yes, change it."
