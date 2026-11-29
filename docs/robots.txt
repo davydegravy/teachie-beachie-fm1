@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davydegravy.github.io/teachie-beachie-fm1/sitemap.xml

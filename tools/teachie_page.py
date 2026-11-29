@@ -16,6 +16,9 @@ import base64, os, re, sys
 import mkcourse                                          # (tools/mkcourse.py: the lessons' pack)
 
 TP_VERSION = "0.2"
+PAGE = "https://davydegravy.github.io/teachie-beachie-fm1/"   # where GitHub Pages serves docs/ of main: for search engines and link previews
+COUNTER = ""          # GoatCounter's site code (its address is CODE.goatcounter.com): visits, installs and lessons sent counted; "" counts nothing
+GOOGLE_VERIFY = ""    # Google Search Console's verification code for the page, "" none
 HOME = "https://github.com/davydegravy/teachie-beachie-fm1"
 
 path = sys.argv[1]
@@ -271,7 +274,7 @@ try: pack, sizes, clips = mkcourse.build()
 except mkcourse.Cant as e: sys.exit("teachie_page: the lessons are not packed: %s" % e)
 head, data = mkcourse.slot_image(pack)
 js = open("web/teachie_lessons.js", encoding="utf-8").read()
-js = js.replace("__TP_PACK__", base64.b64encode(data).decode()).replace("__TP_HEAD__", base64.b64encode(head).decode()).replace("__TP_N__", str(len(sizes)))
+js = js.replace("__TP_COUNTER__", COUNTER).replace("__TP_PACK__", base64.b64encode(data).decode()).replace("__TP_HEAD__", base64.b64encode(head).decode()).replace("__TP_N__", str(len(sizes)))
 LESSONS = """<div class="tp-les" id="tpLes">
 <div class="eyebrow">Step 6 of 6</div>
 <h3 id="tpLesT">The lessons</h3>
@@ -387,6 +390,21 @@ t, n = re.subn(r'(data-t="e[1-5]">Step [1-5]) of 5<', r"\1 of 6<", t)
 if n == 5: new += 1
 else: missed.append("the steps' count (%d of 5)" % n)
 if new != 6: print("teachie_page: the page for a newcomer is not whole (%d of 6)" % new, file=sys.stderr)
+
+# 9. found and shown: a search engine's and a link preview's tags (the page's address, its picture of the lessons), and,
+#    when visits are counted, the sentence on privacy says so
+m = re.search(r'<meta name="description" content="([^"]*)"', t)
+desc = m.group(1) if m else ""
+tags = ('<link rel="canonical" href="%s">\n<meta property="og:type" content="website">\n<meta property="og:url" content="%s">\n'
+        '<meta property="og:title" content="Teachie Beachie: thirty lessons for the M-VAVE FM-1">\n<meta property="og:description" content="%s">\n'
+        '<meta property="og:image" content="%steachie-beachie-lessons.png">\n<meta name="twitter:card" content="summary_large_image">\n' % (PAGE, PAGE, desc, PAGE))
+if GOOGLE_VERIFY: tags += '<meta name="google-site-verification" content="%s">\n' % GOOGLE_VERIFY
+if "</head>" in t: t = t.replace("</head>", tags + "</head>", 1)
+else: missed.append("the head, for the search engines' tags")
+if COUNTER:
+    a = "Private by design: this page sends nothing anywhere but to your FM-1."
+    if a in t: t = t.replace(a, "Private by design: this page sends nothing anywhere but to your FM-1, except a count of visits, installs and lessons sent (GoatCounter: no cookie, nothing about you or your FM-1).")
+    else: missed.append("the sentence on privacy, to say visits are counted")
 
 if re.search(r"SLOOP 2\.8", re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", t, flags=re.S)): missed.append("a mention of SLOOP 2.8 in the page's words (none should be left)")
 open(path, "w", encoding="utf-8").write(t)

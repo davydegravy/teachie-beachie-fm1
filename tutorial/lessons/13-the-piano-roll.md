@@ -27,52 +27,49 @@
 6. **Card:** [KNOB1] walks along / the steps. Its dial says / which step you are on. // The wrong note is / at step 7.
    - **OCT+:** Next
    - **Keys:** silent
-7. **Strip top:** [KNOB1] to step 7.
-   - **Do:** turn KNOB 1 right 6
-   - **Page:** NOTES
-   - **Keys:** silent
-8. **Strip top:** [KNOB2]: one click.
+7. **Strip top:** [KNOB1] to step 7, / then [KNOB2] to C5.
    - **Do:** turn KNOB 2 left 1
+   - **Robot:** turn KNOB 1 right 6, turn KNOB 2 left 1
    - **Until:** lead has C5 on box 7
    - **Page:** NOTES
-   - **Hint:** Step 7 must say C5.
+   - **Hint:** [KNOB1] until STEP / says 7. Then [KNOB2].
    - **Keys:** silent
-9. **Reply:** Fixed.
-10. **Card:** [KNOB2] is NOTE: / higher or lower. / [KNOB3] is LEN: / how long a note lasts. // Let's make the last note / longer. It's at step 9.
+8. **Reply:** Fixed.
+9. **Card:** [KNOB2] is NOTE: / higher or lower. / [KNOB3] is LEN: / how long a note lasts. // Let's make the last note / longer. It's at step 9.
     - **OCT+:** Next
     - **Keys:** silent
-11. **Strip top:** [KNOB1] to step 9.
+10. **Strip top:** [KNOB1] to step 9.
     - **Do:** turn KNOB 1 right 2
     - **Page:** NOTES
     - **Keys:** silent
-12. **Strip top:** [KNOB3] until LEN says 5.
+11. **Strip top:** [KNOB3] until LEN says 5.
     - **Do:** turn KNOB 3 right 3
     - **Until:** lead longest note above 4.5
     - **Page:** NOTES
     - **Keys:** silent
-13. **Card:** One note sounds wrong, / it doesn't belong. // It is at step 13. // Go there, then press / [EDIT] to delete it.
+12. **Card:** One note sounds wrong, / it doesn't belong. // It is at step 13. // Go there, then press / [EDIT] to delete it.
     - **OCT+:** Next
     - **Keys:** silent
-14. **Strip top:** [KNOB1] to step 13.
+13. **Strip top:** [KNOB1] to step 13.
     - **Do:** turn KNOB 1 right 4
     - **Page:** NOTES
     - **Keys:** silent
-15. **Strip top:** Press [EDIT].
+14. **Strip top:** STEP says 13? / Then press [EDIT].
     - **Do:** press EDIT
     - **Until:** lead has nothing on box 13
     - **Page:** NOTES
     - **Hint:** Step 13, then [EDIT].
     - **Keys:** silent
-16. **Reply:** Gone.
-17. **Strip:** Press [HOME].
+15. **Reply:** Gone.
+16. **Strip:** Press [HOME].
     - **Do:** press HOME
     - **Until:** page is TRACKS
-18. **Strip:** The tune, as it should be.
+17. **Strip:** The tune, as it should be.
     - **Wait:** 2 bars
-19. **Strip:** Press [PLAY] to stop.
+18. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-20. **Card:** Piano roll: [SEQ]. / STEP: [KNOB1]. / NOTE: [KNOB2]. / LEN: [KNOB3]. / Delete: [EDIT].
+19. **Card:** Piano roll: [SEQ]. / STEP: [KNOB1]. / NOTE: [KNOB2]. / LEN: [KNOB3]. / Delete: [EDIT].
     - **OCT+:** Done
 
 ## Screens
@@ -117,3 +114,10 @@ first now. Shown as Today / Suggested ("Yes, all of it"):
   later, its natural exercise is a note one step late, moved back: about four more steps, not built.
 
 2026-11-29, the turn icons in every knob's frame (added when the lesson is read): the card `[KNOB1] walks along / the steps. Its dial says / which step you are on.` (it said "left and right"), and `[KNOB2]: one click.`. "Yes, all of them."
+
+2026-11-29, so that [KNOB1]'s frame follows the STEP dial (the firmware of 2026-11-29 fills it on the piano roll when
+a step waits for a note in a box): going to step 7 and lowering its note are one step, `[KNOB1] to step 7, / then
+[KNOB2] to C5.`, done only when step 7 holds C5. Before, the step to step 7 ended after six clicks counted, wherever
+STEP stood, and a fast or wrong turn left the learner changing another note. Step 9 stays as it was (any longer note
+counts). Before the [EDIT], a check: `STEP says 13? / Then press [EDIT].`, as on the wrong step [EDIT] deletes
+another note. ("ok lets handle Lesson 13 now"; "Yes, all of it")

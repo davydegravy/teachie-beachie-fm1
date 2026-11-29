@@ -11,7 +11,7 @@
 enum { PH_OFF, PH_BEGIN, PH_LIST, PH_STEP, PH_PLAY, PH_ECHO, PH_DO, PH_ANSWER, PH_WAIT, PH_MSG, PH_STUCK, PH_END, PH_BYE, PH_TOC };   /* (PH_TOC: the card of the whole course, after START) */
 static const uint8_t *tpc;                          /* the pack, read through the flash window; 0: none found */
 static struct {
-    uint8_t ph, ret, les, nstep, step, hint, at, turned, need, kplay, lastb, ev_r, gen, clip, go, said, turnedk, reshow, bar, held, wrong;   /* wrong: the drum picked that the step did not ask for, once said (its number + 1) */
+    uint8_t ph, ret, les, nstep, step, hint, at, turned, need, kplay, lastb, ev_r, gen, clip, go, said, turnedk, reshow, bar, held, wrong, step0;   /* step0: where the piano roll's STEP stood when the step began (the frame's fill); wrong: the drum picked that the step did not ask for, once said (its number + 1) */
     uint16_t pressed, twice, played;
     const uint8_t *st;                              /* the step under way (its length, then its kind) */
     uint32_t ms, last, t0, t_hint, t_end, t_off, t_lastb, t_out;   /* ms: our own clock (the firmware's wraps every 72 s) */
@@ -389,6 +389,7 @@ CCOLD static void c_step_begin(void)
     C.hint = C.at = C.turned = C.said = C.turnedk = C.held = 0; C.pressed = C.twice = C.played = 0; C.lastb = 255; C.go = 255; C.t_off = 0;
     C.t0 = C.ms; C.t_hint = C.ms + 25000u; G.cap_keys = G.cap_btn = 0; G.cap_enc = 0; c_leds();
     for (int e = 0; e < 7; e++) C.clk[e] = 0;
+    C.step0 = (uint8_t)ne_step;
     if (kind == CK_SETUP) { const uint8_t *e = c_field(CT_SETUP, 0, &n); if (e) c_setup(e, n); c_after(PH_WAIT); return; }
     if (c_field(CT_SILENT, 0, &n)) G.cap_keys = 0x7FFFFFFu;
     if (kind >= CK_CARD && kind <= CK_REPLY) { c_words(); if (!c_strip(kind)) G.only = 1; }
@@ -532,6 +533,25 @@ CCOLD static void c_fills(void)
             f[one] = (uint8_t)q; dir = (uint8_t)(k < v0 ? dir | 1u << one : dir & ~(1u << one));
             if (q < 255) break;                       /* (several: the first not yet reached says how far) */
         }
+    /* (2026-11-29) the piano roll's STEP dial, [KNOB1]: a step there that waits for notes in boxes sends the learner to
+     * a step, and its Do names no turn (on a real knob clicks are not the way to a step). The frame fills by how much
+     * of the way is covered from where STEP stood when the step began to the first box still lacking its note, from
+     * either side; full only on that box, or when no box lacks its note */
+    if (C.ph == PH_DO && sticky == PG_NOTES && !is_drum(trk)) {
+        int hn, has = 0; uint32_t lack = 0;
+        for (const uint8_t *e = c_field(CT_UNTIL, 0, &hn), *end = e ? e + hn : 0; e && e < end; e += 1 + e[0])
+            if (e[1] == CC_HAS && e[2] == trk) { has = 1; lack |= c_miss(e + 1); }
+        if (has) {
+            int tb = 0, cur = ne_step, d0, dd;
+            while (tb < 16 && !((lack >> tb) & 1u)) tb++;
+            if (tb >= 16) f[2] = 255;
+            else {
+                d0 = tb > C.step0 ? tb - C.step0 : C.step0 - tb; dd = tb > cur ? tb - cur : cur - tb; if (!d0) d0 = 1;
+                f[2] = (uint8_t)(dd >= d0 ? 0 : (d0 - dd) * 255 / d0);
+                dir = (uint8_t)(cur > tb || (cur == tb && C.step0 > tb) ? dir | 4u : dir & ~4u);   /* (bit 2: KNOB 1, filled from the right) */
+            }
+        }
+    }
     for (int e = 0; e < 7; e++) if (G.kf[e] != f[e]) { G.kf[e] = f[e]; G.gen++; }
     if (G.kdir != dir) { G.kdir = dir; G.gen++; }
 }
@@ -616,7 +636,7 @@ CCOLD static void course_tick(void)                  /* each round of the interf
         if (C.ph == PH_DO && C.ms >= C.t_hint) {     /* it takes long: a hint; after the last one, the offer to do it */
             int hn; const uint8_t *h = c_field(CT_HINT, C.hint, &hn);
             if (h) { c_show(kind, h, hn, 0, 0); C.hint++; C.t_hint = C.ms + 25000u; }
-            else if (d && C.ms >= C.t_hint + 20000u) {
+            else if ((d || C.hint) && C.ms >= C.t_hint + 20000u) {   /* (2026-11-29: with no Do too, once its hints are through: SHOW ME then moves on) */
                 c_leds(); G.cap_btn = 1u << BTN_OCT_UP | 1u << BTN_OCT_DOWN; G.led[BTN_OCT_UP] = G.led[BTN_OCT_DOWN] = 5; G.only = 1;
                 c_say(CK_CARD, "Stuck?\nI can do this step for you.", "No", "Show me"); C.ph = PH_STUCK;
             }

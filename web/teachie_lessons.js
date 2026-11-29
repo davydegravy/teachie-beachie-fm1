@@ -9,6 +9,16 @@
 const TP_PACK = Uint8Array.from(atob("__TP_PACK__"), c => c.charCodeAt(0));   /* the lessons */
 const TP_HEAD = Uint8Array.from(atob("__TP_HEAD__"), c => c.charCodeAt(0));   /* their slot's header: 480 bytes, the length and the CRC inside */
 const TP_N = __TP_N__;                                                        /* how many lessons */
+const TP_COUNTER = "__TP_COUNTER__";                                         /* GoatCounter's site code (tools/teachie_page.py, COUNTER); empty: nothing is counted */
+/* (2026-11-29) a count of visits, installs and lessons sent: one small image asked of GoatCounter (goatcounter.com),
+ * no script and no cookie; the page's path, its title, and for a visit where it was linked from */
+function tpCount(what, visit) {
+  if (!TP_COUNTER || !W.Image) return;
+  try {
+    const q = 'p=' + encodeURIComponent(what) + (visit ? '&t=' + encodeURIComponent(document.title || '') + '&r=' + encodeURIComponent(document.referrer || '') : '&e=true') + '&rnd=' + Math.random().toString(36).slice(2);
+    const i = new W.Image(); i.referrerPolicy = 'no-referrer'; i.src = 'https://' + TP_COUNTER + '.goatcounter.com/count?' + q;
+  } catch (e) {}
+}
 const TP_SAMPLE = 13, TP_GUIDE = 21;                                          /* ED_SAMPLE, ED_GUIDE */
 const TP_FM1 = /SLOOP|Felucca|CRITICAL|FM-1/i;        /* a FM-1 running a firmware, by its port's name (MIDI MODE's, UPD, left out) */
 const TP = { out: null, inp: null, wait: null, busy: false, sending: false, patience: 30000 };
@@ -118,7 +128,7 @@ async function tpSend(slot) {
     }
     try { await tpTry(TP_GUIDE, [5]); } catch (e) {}    /* the start's card again, in the lessons' own letters now */
     $('tpMeta').textContent = TP_N + ' lessons, in sample slot USR' + (k + 1) + '. On the FM-1, press OCT+ to start.';
-    show('tpDone', true); log(TP_N + ' lessons on the FM-1, in sample slot USR' + (k + 1) + '.', 'ok');
+    show('tpDone', true); log(TP_N + ' lessons on the FM-1, in sample slot USR' + (k + 1) + '.', 'ok'); tpCount('lessons-sent');
     tpReady();
   } catch (e) {
     show('tpProg', false);
@@ -135,6 +145,8 @@ function tpReady() {
 }
 function tpStep() { const p = $('p6'); if (p.classList && p.classList.contains('tp-pending')) stepState(6, step === 6 ? 'now' : ''); }
 const tpGo = go;
-go = n => { const p = $('p6'); if (p.classList && (n !== 6 || done6)) p.classList.remove('tp-only'); tpGo(n); tpStep(); setTimeout(tpStep, 0); };
+let tpInstalled = false;
+go = n => { const p = $('p6'); if (p.classList && (n !== 6 || done6)) p.classList.remove('tp-only'); if (n === 6 && done6 && !tpInstalled) { tpInstalled = true; tpCount('install-done'); } tpGo(n); tpStep(); setTimeout(tpStep, 0); };
+tpCount(W.location && W.location.pathname || '/', true);   /* the visit */
 $('tpOnly').onclick = e => { if (e && e.preventDefault) e.preventDefault(); if (busy()) return; const p = $('p6'); if (p.classList) p.classList.add('tp-only'); go(6); };
 if (W.addEventListener) W.addEventListener('beforeunload', e => { if (TP.sending) { const s = 'The lessons are being sent. Leaving now interrupts it.'; e.preventDefault(); e.returnValue = s; return s; } });

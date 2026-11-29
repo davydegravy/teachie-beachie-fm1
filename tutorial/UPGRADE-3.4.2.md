@@ -1108,6 +1108,47 @@ the real FM-1". In short:
   its hands' thread, which is still turning a knob when the simulated FM-1 is closed. All 27 of its checks pass
   and it says OK; to tidy.
 
+## The second round and the release (2026-11-29): where it stands, to pick up
+
+The course's author wants this on `main` and public once they have gone through it on their FM-1 again. Any model
+can pick it up from here; the lesson work is done and committed (`1e10b96`).
+
+**Firmware changed on 2026-11-29, built and checked the same day** by a helper on a cheaper model, at the course's
+author's word: both builds, the checks, the five lesson runs (30 of 30 each), and the two new behaviours seen on the
+simulated FM-1 (lesson 8's frame empty, half, full on step 4, not full on 5, full again on 4; lesson 18's Stuck card
+45 s after its hint, SHOW ME moving on). The rooms: 2,424 free before the sample bank (248 bytes for 2 and 3),
+1,880, 200, 184, 76,076.
+
+1. `fw/main.c`, `guide_ctl`: a framed name is matched without the three turn icons (`{`, `}`, `|`), so `[KNOB1 }]`
+   still fills. (In `1e10b96`.)
+2. `fw/course.inc`, `c_fills`: on the piano roll (page NOTES) [KNOB1]'s frame follows the STEP dial when the step
+   waits for notes in boxes (`CC_HAS` on the selected track): filled by how much of the way from `C.step0` (STEP at
+   the step's begin) to the first box still lacking its note is covered; full only on that box. For lesson 8's five
+   note steps, whose Do names no turn.
+3. `fw/course.inc`, the hints' timer: a step with hints and no Do now gets `Stuck? I can do this step for you.` 20 s
+   after its last hint (it was `d &&`, now `(d || C.hint) &&`); SHOW ME then moves on. For lesson 18's "find CRUSH".
+
+**Also that day:** lesson 13 (going to step 7 and lowering its note made one step, so [KNOB1]'s frame follows the
+dial; a check before [EDIT]); and on the installer page (`tools/teachie_page.py`, `web/teachie_lessons.js`) a count of
+visits, installs and lessons sent with GoatCounter, OFF until `COUNTER` holds the site's code (then the page's
+sentence on privacy says so), the tags for search engines and link previews (`PAGE`, `GOOGLE_VERIFY` for Search
+Console), and `docs/robots.txt`, `docs/sitemap.xml`. The thirty sheets of screens are remade with the icons.
+
+**To do, in order:**
+
+1. The course's author: a GoatCounter account and its site code; Google Search Console's verification code. Each
+   goes into one line of `tools/teachie_page.py`; then `fw/build.sh` again.
+2. The page's twelve screens (`assets/shots/`, by the scratch script of step 9 or by hand) show knobs without icons
+   in lessons 8, 12, 13, 21, 22: to retake. Then the page rebuilt.
+3. The course's author installs it from the local page (firmware this time: backup first) and goes through it.
+4. On their word: `main` fast-forwarded to this branch, pushed (GitHub Pages serves `docs/` of `main`).
+
+**Known and left:** the drum grid crackles on SLOOP 3.4.2 (SLOOP's, repaired in 3.4.4, which has crash reports; "the
+crackling thing is not our problem"); the drum grid's STEP dial ([KNOB2], lesson 28) and lesson 13's `[KNOB1] to step
+N.` are not read, so those frames stay plain or count clicks; the computer-led player (`tutorial/tp/lesson.py`) does
+not fill the STEP dial's frame and offers help only on a step with a Do; SLOOP's browser test of the editor has not
+run with the "your sounds" repair.
+
 ## Not done
 
 Step 10 of "The plan for the full move": a real FM-1. The run on Linux is done (above), its finding repaired and

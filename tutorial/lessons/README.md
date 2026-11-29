@@ -259,10 +259,13 @@ one way only (by its Do, else its Robot), "either way" everywhere else (a card a
     from where it stood when the step began to 50. The Do's number is then only what the robot turns.
   So a turn of a set number of clicks needs its true count in the Do, and a strip that names a knob should name the
   knob the Do turns.
-  - **not on the piano roll's STEP dial.** The lesson cannot read where STEP stands, and on a real knob clicks are
-    not the way to a step (turned quickly it moves more than one, and a learner may come from either side). A step
-    that sends the learner to a step leaves the turn out of its Do, so the frame stays plain, and gives the robot
-    its turn in `Robot:`. The key still blinks only when STEP is on the step. Lesson 8 does it this way.
+  - **the piano roll's STEP dial, [KNOB1]:** on a real knob clicks are not the way to a step (turned quickly it
+    moves more than one, and a learner may come from either side). A step there that waits for notes in boxes
+    leaves the turn out of its Do and gives the robot its turn in `Robot:`. The FM-1 then fills [KNOB1]'s frame by
+    itself (`fw/course.inc`, `c_fills`, since 2026-11-29): by how much of the way STEP has gone to the first box
+    that still lacks its note, from either side, full only on that box. The key blinks only when STEP is there.
+    Lesson 8 does it this way. The drum grid's STEP dial ([KNOB2], lesson 28) and steps with no boxes to wait for
+    (lesson 13's `[KNOB1] to step 7.`) are not read yet: there the frame stays plain, or counts the Do's clicks.
 
 ### The words of Until
 
