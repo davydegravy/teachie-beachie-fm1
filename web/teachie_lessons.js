@@ -11,12 +11,15 @@ const TP_HEAD = Uint8Array.from(atob("__TP_HEAD__"), c => c.charCodeAt(0));   /*
 const TP_N = __TP_N__;                                                        /* how many lessons */
 const TP_COUNTER = "__TP_COUNTER__";                                         /* GoatCounter's site code (tools/teachie_page.py, COUNTER); empty: nothing is counted */
 /* (2026-11-29) a count of visits, installs and lessons sent: one small image asked of GoatCounter (goatcounter.com),
- * no script and no cookie; the page's path, its title, and for a visit where it was linked from */
+ * no script and no cookie; the page's path, its title, and for a visit where it was linked from. Not when the page
+ * is opened from a computer of its own (localhost), as while it is tried */
 function tpCount(what, visit) {
   if (!TP_COUNTER || !W.Image) return;
+  const h = W.location && W.location.hostname || '';
+  if (!h || /^(localhost|127\.|\[::1\]|0\.0\.0\.0)|\.local$/.test(h)) return;   /* (the page tried on a computer of its own: not counted) */
   try {
     const q = 'p=' + encodeURIComponent(what) + (visit ? '&t=' + encodeURIComponent(document.title || '') + '&r=' + encodeURIComponent(document.referrer || '') : '&e=true') + '&rnd=' + Math.random().toString(36).slice(2);
-    const i = new W.Image(); i.referrerPolicy = 'no-referrer'; i.src = 'https://' + TP_COUNTER + '.goatcounter.com/count?' + q;
+    const i = new W.Image(); i.src = 'https://' + TP_COUNTER + '.goatcounter.com/count?' + q;
   } catch (e) {}
 }
 const TP_SAMPLE = 13, TP_GUIDE = 21;                                          /* ED_SAMPLE, ED_GUIDE */
