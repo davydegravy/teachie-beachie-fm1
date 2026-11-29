@@ -1899,6 +1899,14 @@ screen and chip, and is going through the lessons. Notes as they come, nothing c
    is plain (half the number, 6 dB less); the drums alone come out at -37.2 dB at level 30, so about 31 in place of
    the song's 104 gives the old balance back. Lesson 14 sets every track to 100 by its own Setup and would need its
    drums lower in the same way.
+   **Corrected 2026-11-28, from SLOOP's source: SLOOP did this on purpose, and it is our song that was not brought
+   along.** In 3.4.0 the kits were made 3 times as loud (+9.5 dB, `GB_DRUM_GAIN` in `engine/drum.c`, the kicks 3 dB
+   more), because a user found them barely heard. SLOOP made up for it in its own projects: a new project's drums
+   start at 45 where they started at 85, and a project saved before 3.4 has its drum level divided by 3 when it is
+   opened (`app/project.c`). The lessons do not open a project: they write the song's levels as they are, and 104
+   was set by ear on 3.3.7. So 104 divided by about 3 is what the measurement found (31). The move to 3.4.2 should
+   have caught this; no check listens to the mix. An issue drafted for SLOOP about it ("drums dominate the mix")
+   was held back for that reason.
 
 6. **A scratchy sound on the drum grid, on the real FM-1** ("oh yeah I can hear the scratchy sound in the drum
    grid--it is bad"). Two causes are possible and not yet told apart: SLOOP 3.4.2's own drum grid, which reads the
@@ -1934,6 +1942,7 @@ screen and chip, and is going through the lessons. Notes as they come, nothing c
    much worse than the last Sloop version"). So far two causes are known, items 5 and 6: the kits about 12 dB
    louder against everything else, and the drum grid's crackle. The first is ours to balance in the song; the
    second is SLOOP's, repaired in 3.4.4. Whether more is wrong is to be heard again once both are out of the way.
+   Heard through a headset plug the FM-1 does not take: see 2026-11-28.
 
 **Made the same day, before the play-through went on** ("I think I want to make those changes and get them on my FM-1
 before continuing"), each lesson shown as Today / Suggested after it had played both ways on the simulated FM-1:
@@ -1950,6 +1959,147 @@ before continuing"), each lesson shown as Today / Suggested after it had played 
 - **Not made:** the knob's frame following the STEP dial (firmware); the drum grid's crackle (SLOOP's, item 6).
 - **Still to redo:** the page's picture of lesson 1 (`assets/shots/lesson-01.png`), where the drums' level bar is now
   shorter.
+
+## 2026-11-28: the sound, and the headphone plug
+
+The course's author went on through the lessons on the real FM-1 with the lessons of `894b712`, and the sound still
+seemed wrong. Their notes on the levels that day were heard through a headphone plug the FM-1 does not take (below),
+and they withdrew them once that was found.
+
+**Measured on the simulated FM-1,** the new version with the song's drums at 31 against 3.3.7 with the song as it was,
+at the same MASTER (RMS, dB; the change from 3.3.7):
+
+| | 3.3.7 | 3.4.2 | change |
+|---|---|---|---|
+| kick alone | -44.9 | -42.9 | +2.0 |
+| snare alone | -55.7 | -57.4 | -1.7 |
+| hat alone | -70.6 | -71.6 | -1.0 |
+| bass | -48.4 | -46.8 | +1.6 |
+| lead | -49.6 | -46.0 | +3.6 |
+| chords | -46.2 | -45.6 | +0.6 |
+| pad | -49.6 | -49.7 | -0.1 |
+
+- **Every sound is within 3.6 dB of where it was.** The hats are 3 dB lower against the kick (SLOOP's kicks +3 dB).
+- **The limiter does nothing with this song,** in either version, at any MASTER up to full: the band's level follows
+  MASTER exactly, and its peak at full MASTER is -9.2 dB (3.3.7: -11.1).
+- **The tone is the same:** the whole band in six bands from under 80 Hz to over 10 kHz is 0.2 to 2.0 dB louder in
+  each, with no tilt.
+
+**The cause: a headset plug.** Both pairs of headphones that sounded bad, on both days, have a plug with three black
+rings (four contacts, as for a microphone), the child's inexpensive pair too ("there is no microphone--or not that I
+am aware of"). The old pair that sounded right through the whole 3.3.7 play-through has two. The FM-1's jack is made
+for three contacts: pushed fully in, a four-contact plug leaves the ground on the wrong contact, and the two earpieces
+play the difference of left and right, so what sits in the middle (bass, kick, hats) nearly vanishes and what is
+panned (the chords, +12 with chorus) stands out. Shown on the FM-1: the bass panned hard to one side only got louder,
+and with the plug eased out a little the bass came back; then the child's pair, eased out: "it sounds great". The
+FM-1's jack and its sound are fine. A sound two-ring plug has not been tried yet (the only one at hand is bent and is
+not going back in).
+
+- **What stands** is what was measured or told apart another way: the drums three times too loud until lowered
+  (measured; SLOOP's kits made louder on purpose in 3.4.0, which our song missed), the hats 3 dB lower against the
+  kick (measured), the drum grid's crackle (gone on the main screen with the same headphones).
+- **For the course:** many children's headphones have this plug. The cure is a headset splitter: the headphones into
+  its socket, its headphone plug into the FM-1. The page and the README do not mention headphones; to add.
+- The issue drafted for SLOOP about the mix was not posted.
+
+## 2026-11-29: notes from lessons 5 to 30 on the real FM-1
+
+The course's author's notes from going through the rest of the course on the trial (lessons of `894b712`), in their
+words, each with the step it points to. Nothing changed yet. The notes on how lessons 20, 21, 22 and 28 sound were
+heard with the headset plug eased out to where it sounds right ("I made the comment about not being dramatic enough
+with the headseat in the correct position --the sound was good"): they stand.
+
+1. **Icons for a knob's direction** ("I think it would be helpful to make a few more font icons specifically
+   directional icon that we can potentialy put inside the border of a knob button"). Decision 12 already allows
+   curved arrows in the lessons' font; asked for again in notes 3, 4, 8 and 10.
+2. **Lesson 5, step 16, `Play along on the keys. / [OCT+] when done.`** ("I don't like the play along. People don't
+   know what to do on this step, why are we telling them to play along?").
+3. **Lesson 6.**
+   - Step 4, `The big number is the tempo. Turn [SELECT] up past 135.`: "can we use the [select] directional button".
+   - Step 9, `Press [SEQ] for the drum grid.` ("this does not work seq doesn't always go to drum grid is there another
+     way? The drum track needs to be highlighted then press seq--We need to do a better job of explaining how seq
+     works it will step into the highlighted track. So when you are on the drum track it steps into the drum grid.
+     Is that correct?"). Yes: [SEQ] opens the step page of the track picked, the drum grid on the drums and the piano
+     roll on any other (`docs/GUIDE.md`, "SEQ tapped").
+   - Step 19, `Turn [KNOB1]: SAVE.` ("For save can we say turn it right or use the clockwise icon?").
+4. **Lesson 8, step 10, `[KNOB1] to step 4: [3].`** ("It's not using directional button for Knob1 to get to step 4").
+   On purpose since 2026-11-27: the frames on the piano roll's note steps stay plain until the lesson can read the
+   STEP dial (firmware, not built).
+5. **Lesson 16** ("This did not go well, whenever we need to hold a key you need to say hold"). Step 12, `And to
+   pattern 2: / [SAVE] + [2].` ("It gets stuck at and to pattern 2 need to say hold"); step 11 says `Hold [SAVE],
+   tap [1].`
+6. **Lesson 17.** Step 6, `Again, when the light / reaches [13].` ("again what?"). And the lesson: "This lesson is so
+   bad, it's even worse than before. Can we look at the last lesson 17? It's more important to make it understandable
+   than to teach to try to teach them fills and confuse them. Fills are so complicated if we cannot explain it in an
+   easy way we should remove fills entirely."
+7. **Lesson 19.**
+   - Steps 4 and 10, `Tap [FX] until the bottom / corner says FX 1/7.` and `... DLY 6/7.` ("as soon as you press fx
+     there is a strip over the bottom"; "its not that big of a deal because the strip comes up, but the user never
+     sees what they are being asked to look for"). The step ends the moment the page is reached, and the next
+     step's strip, at the bottom, covers the corner at once.
+   - Step 11, `[KNOB1] is TIME: / the echo time.` ("doesn't say left or right (could use directional icons here) it
+     doesn't say what to do").
+8. **Lesson 20** ("We should have directional buttons any time we can. I think there is one in here that doesn't use
+   one"; "How can we make it more dramatic").
+9. **Lesson 21** ("For the filter one just keep reminding them to press the keys to hear the difference. How can we
+   make it more dramatic").
+10. **Lesson 22** ("I don't hear the wobble how can we make it more dramatic").
+11. **Lesson 23, "now the worst lesson. Not good because it's the end of part 3."**
+    - The fills: "I don't like the fills they are so complicated and frustrating I think it would be better not to
+      include it in this lesson."
+    - Step 5, `Now mark one note / as a fill note.`: "it should tell me how. I have no idea how. Give me
+      instructions." The how is only in its hint.
+    - Its second hint, `Top says NO HIT HERE? / The box is empty now. / [OCT-], then tap it again.`: "I do not know
+      what I am supposed to do I can't see the top."
+    - **Stuck, with no offer to do it:** "It never came and asked me if it could do it for me I was stuck and I
+      needed to turn off the FM-1 to get through it--this is the absolute worst thing for a user. This happened to
+      me multiple times on this step." **Found:** the FM-1 offers `Stuck? I can do this step for you.` only on a
+      step that has a Do (`fw/course.inc`, the hints' timer: `else if (d && ...)`). This step has none (only
+      `Robot:`), so after its hints nothing more comes, ever. Eight steps of the course are like it: lesson 11 steps
+      4, 6 and 14; lesson 12 step 10; lesson 18 step 10; lesson 21 step 3; lesson 23 step 5; lesson 30 step 9. Most
+      are "play a few keys" and cannot stick; lesson 23's and lesson 12's can.
+    - "If a user accidentally holds SAVE and Taps 2 it goes into 2 the strip still tells them to try to Save this is
+      very confusing."
+12. **Lesson 28.**
+    - "Swing needs to be more compelling I can barely hear the difference."
+    - Steps 10 and 11, `[KNOB2] to STEP 4. / Then [KNOB4] to HARD.` and `The same on steps / 8, 12 and 16.`: "when
+      you get to step 4 the directional button is not complete it wants you to go to step 8 ... we should do it one
+      at a time with the user for each time. I can't advance this step on my own. Im not even sure what type of drum
+      I am supposed to be doing this on." The frame counts the clicks of several turns, as lesson 8 did.
+13. **Lesson 30** ("I am used to the method where you hold down save and then k1 k2 k3 k4 etc stop copy one pattern to
+    the next. I'm having trouble doing that because the card keeps coming up and asking me if I am done. It keeps
+    putting me into the page where you can write the pattern down with the knobs I don't know how to get out of that.
+    Unfortunately this lesson is not as good as before."). **Likely:** step 9 waits for `says only PROJECT SAVED`, and
+    on SLOOP 3.4.2 [SAVE] held + a pattern's key held 1.5 s saves the project too (`docs/GUIDE.md`); so every save
+    into a pattern ends step 9 and brings up `Is your song finished?`. And [SAVE] held + several keys in one hold is
+    now a chain. To try on the simulated FM-1.
+
+## 2026-11-29: the second round made, and the turn icons
+
+The course's author asked to "fix everything that we can fix" before release, going "through each lesson that I
+commented on one at a time", with "a clockwise and counter clockwise font icon" in "every lesson that has a knob";
+"the crackling thing is not our problem"; "before we release I want to put this on my FM-1 and go through it again".
+
+- **The turn icons:** three pictures in the lessons' font (`tools/mklessonfont.py`): clockwise, counter-clockwise,
+  and either way. Chosen over several rounds of pictures on the simulated FM-1 ("make it a little thicker and make
+  the head of the arrow slightly bigger"; "can you make it so the arrowhead is at the top of the circle"; "the
+  arrowhead looks less defined ... clean that up"; "I prefer the icon inside the button"; "every step that has a
+  knob button should include this, whether it says direction or not"; "I think I like C but I want the arrowheads to
+  be more defined on the outsides"). Inside the knob's frame, put there when a lesson is read, never written; the
+  firmware reads the name in the frame without it (`fw/main.c`, `guide_ctl`: three characters skipped). "We no longer
+  need to say right or left though because those are redundant": taken out wherever the icon says it. Every card
+  and strip measured with the icons; the lines they pushed over were reworded.
+- **The lessons, one at a time,** each shown whole as Today / Suggested with its picture and played both ways on
+  the simulated FM-1 first: 5, 6, 8, 16, 17 (rebuilt: the one-press fill and the rolls only), 19, 20, 21, 22, 23 (no
+  fill note), 28, 30; then the small fixes in 9, 11, 12, 13, 15, 27 and 29. What changed and why is in each lesson's
+  Tester notes, with the author's words.
+- **Found on the way:** a knob click moves a sound's value one step of 127, so "five clicks" changed nothing anyone
+  could hear (lesson 20's drive, 21's attack, release and cutoff, 22's wobble, 28's swing): those turns now go much
+  further ("The new settings are extreme, but I think that is good, the kids will really hear the difference").
+  [SEQ] reopens a track's page shown last, so "Press [SEQ] for the drum grid" could land on the kit's page: now
+  "Tap [SEQ] until the top says DRUMS". A step with no Do gets no offer to be done for the learner.
+- **Still to do before release:** the knob's frame following the STEP dial (firmware); a step with no Do offering
+  at least to move on (firmware); the full checks; then the course's author through it all again on their FM-1.
 
 ## To do next
 

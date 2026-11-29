@@ -14,24 +14,24 @@
 1. **Setup:** song HOUSE ONE section C; lead sound FAT LEAD; mute lead; track lead; page TRACKS
 2. **Card:** Every sound has a shape: / how it starts, / how long it rings, / how bright it is. // You can change all three.
    - **OCT+:** Go
-3. **Strip:** Play a few keys. / A plain, sharp sound.
+3. **Strip:** Play the blinking keys. / A plain, sharp sound.
+   - **Do:** tap A4 C5 E5
    - **Until:** played 3 keys
-   - **Robot:** tap A4 C5 E5
 4. **Strip:** Press [ENV].
    - **Do:** press ENV
    - **Until:** page is ENV
 5. **Card:** ATK is the attack: / how fast a note starts. // Turn [KNOB1] up and / keep playing to hear it.
    - **OCT+:** Next
-6. **Strip:** [KNOB1], ATK: up.
-   - **Do:** turn KNOB 1 right 5
-   - **Until:** lead ATK above 50
+6. **Strip:** [KNOB1], ATK: far up. / Keep playing keys.
+   - **Do:** turn KNOB 1 right 85
+   - **Until:** lead ATK above 85
    - **Page:** ENV
 7. **Reply:** It fades in.
 8. **Card:** REL is the release: / how long a note rings / after you let go.
    - **OCT+:** Next
-9. **Strip:** [KNOB4], REL: up.
-   - **Do:** turn KNOB 4 right 5
-   - **Until:** lead REL above 70
+9. **Strip:** [KNOB4], REL: far up. / Keep playing keys.
+   - **Do:** turn KNOB 4 right 75
+   - **Until:** lead REL above 100
    - **Page:** ENV
 10. **Card:** Brightness comes from / the sound's own filter. // Turn it down: dark, soft. / Turn it up: bright, sharp. // Its page is called FLT.
     - **OCT+:** Next
@@ -39,21 +39,22 @@
     - **Do:** press EDIT
     - **Until:** page is FILTER
     - **Robot:** press EDIT, press EDIT, press EDIT, press EDIT, press EDIT, press EDIT
-12. **Strip top:** [KNOB1], CUT: down.
-    - **Do:** turn KNOB 1 left 5
-    - **Until:** lead E4 below 45
+12. **Strip top:** [KNOB1], CUT: low. / Keep playing keys.
+    - **Do:** turn KNOB 1 left 55
+    - **Until:** lead E4 below 20
     - **Page:** FILTER
 13. **Reply:** Darker.
-14. **Strip top:** [KNOB1], CUT: up high.
-    - **Do:** turn KNOB 1 right 5
-    - **Until:** lead E4 above 95
+14. **Strip top:** [KNOB1], CUT: up high. / Keep playing keys.
+    - **Do:** turn KNOB 1 right 100
+    - **Until:** lead E4 above 115
     - **Page:** FILTER
 15. **Reply:** Brighter.
 16. **Strip:** Press [HOME]. / Then [PLAY].
     - **Do:** press HOME, press PLAY
     - **Until:** page is TRACKS and playing
-17. **Strip:** Play your sound / over the song. / [OCT+] when done.
-    - **OCT+:** Done
+17. **Strip:** Play [5], [6] and [7] / over the song.
+    - **Do:** tap box 5 6 7
+    - **Until:** played 3 keys
 18. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
@@ -93,3 +94,14 @@ The lesson's cards and strips in order, from the robot's run on the simulated FM
   page as the corner does, as in lessons 19 and 20. `Tap [EDIT] until the bottom` is 225 px and wraps; the line starts
   with the button, as lesson 13's `[KNOB3] until LEN says 5.` does.
 - The filter's strips (steps 12 and 14) stay at the top. Still 19 steps.
+
+2026-11-29, on the real FM-1, the second round ("For the filter one just keep reminding them to press the keys to hear
+the difference. How can we make it more dramatic").
+
+- **Every turn says to keep playing,** since nothing sounds without keys: `[KNOB1], ATK: far up. / Keep playing
+  keys.`, and so REL, `CUT: low.` and `CUT: up high.`
+- **The turns go much further:** a click moves a value one step of 127, so ATK above 85 (was 50), REL above 100
+  (was 70), CUT below 20 (was 45) and above 115 (was 95).
+- **Two steps given a job:** `Play the blinking keys. / A plain, sharp sound.` (it had no Do, so no offer to help),
+  and the play-along, as in lesson 5: `Play [5], [6] and [7] / over the song.` "Yes, all of it."
+

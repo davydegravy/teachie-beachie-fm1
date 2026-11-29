@@ -1917,7 +1917,7 @@ COLD static int g_same(const char *a, const char *b) { for (;; a++) { if (*a == 
 COLD static int guide_ctl(const char *s, int n)
 {
     char b[12]; int k = 0, v = 0;
-    for (int i = 0; i < n && k < 11; i++) if (s[i] != ' ') b[k++] = s[i];
+    for (int i = 0; i < n && k < 11; i++) if (s[i] != ' ' && s[i] != '{' && s[i] != '}' && s[i] != '|') b[k++] = s[i];   /* (a knob's turn icon, in its frame: not part of the name) */
     b[k] = 0;
     for (int i = 0; i < 14; i++) if (g_same(CAL_BTN[i], b)) return 1 + i;
     for (int i = 0; i < 7; i++) if (g_same(CAL_ENC[i], b)) return 16 + i;

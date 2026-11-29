@@ -13,7 +13,7 @@
 1. **Setup:** song HOUSE ONE section C, 1 bar; bass empty; lead empty; chords empty; pad empty; drums empty; track drums; pick KICK; page STEPS
 2. **Card:** Part 2 ends with a loop / of your own. // Drums first, then / at least one more track.
    - **OCT+:** Go
-3. **Card:** Drums: a black key picks, / a white key fills a box. / A track: [ALGORITHM]. / Its notes: [SEQ], then / [KNOB1] and the keys. / Or record live: [REC]. / Undo: [EDIT] + [OCT-].
+3. **Card:** Drums: black key picks, / white key fills a box. / Track: [ALGORITHM]. / Notes: [SEQ], [KNOB1] / and the keys. / Record live: [REC]. / Undo: [EDIT] + [OCT-].
    - **OCT+:** Start
 4. **Strip:** Drums first. / [OCT+] when ready.
    - **OCT+:** Ready
@@ -105,3 +105,5 @@ first free step both ways: the moves on its card and its way of saving were the 
   FM-1 saves by itself when the music is stopped and untouched for about two and a half seconds, and then says
   `PROJECT SAVED (AUTO)`; the step took that for the learner's own save and ended without [KNOB1] being turned.
   The music plays during this lesson's save, so it could only happen if the learner stopped it.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): the cheat sheet in seven lines with the icons: `Drums: black key picks, / white key fills a box. / Track: [ALGORITHM]. / Notes: [SEQ], [KNOB1] / and the keys. / Record live: [REC].`. "Yes, all of them."

@@ -126,6 +126,22 @@ class Lesson:
                 if where is s: s.text = txt
                 else: where[1] = txt
         if [s.n for s in self.steps] != list(range(1, len(self.steps) + 1)): raise Bad("%s: the steps should be numbered 1, 2, 3 ... in order" % self.name)
+        for s in self.steps: turn_icons(s)
+
+# A knob's frame carries a picture of the way to turn it (2026-11-29, "every step that has a knob button should include
+# this"), added here, so a lesson file never writes it: the lessons' fonts hold three (tools/mklessonfont.py), } clockwise,
+# { counter-clockwise, | either way. A strip or a hint whose step turns the knob one way only (its Do, else its Robot)
+# gets that way; anything else, a card above all, gets "either way". The FM-1 reads the name in the frame without it.
+TURN_KNOB = re.compile(r"\[(KNOB ?[1-4]|SELECT|ALGORITHM|PRESETS)\]")
+def turn_icons(s):
+    moves = " ".join(v for k, v in s.subs if k in ("Do", "Robot"))
+    def icon(m):
+        name = m.group(1).replace(" ", "").upper(); word = "KNOB " + name[-1] if name.startswith("KNOB") else name
+        ways = set(w.lower() for w in re.findall(r"\bturn %s (right|left)\b" % word, moves, re.I))
+        return "[%s %s]" % (m.group(1), "}" if ways == {"right"} else "{" if ways == {"left"} else "|")
+    s.text = TURN_KNOB.sub(icon, s.text)
+    for sub in s.subs:
+        if sub[0] in ("Hint", "Right", "Wrong"): sub[1] = TURN_KNOB.sub(icon, sub[1])
 
 def advances(k):
     """the width of each letter of one of the lessons' fonts (0 the small one, 1 the large), from assets/fonts/lessons-font.bin

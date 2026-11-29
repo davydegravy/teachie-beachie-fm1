@@ -35,11 +35,11 @@
     - **Do:** press SEL
     - **Until:** page is KEY
     - **Hint:** Press [SEL] until the / bottom corner says / SEL 1/2.
-11. **Strip top:** [KNOB2] right until / SCL says MIN.
+11. **Strip top:** [KNOB2] until / SCL says MIN.
     - **Do:** turn KNOB 2 right 2
     - **Page:** KEY
-    - **Hint:** Two clicks right. / SCL is [KNOB2]'s name.
-12. **Strip top:** [KNOB3]: one click right. / QNT says SNAP.
+    - **Hint:** Two clicks. / SCL is [KNOB2]'s name.
+12. **Strip top:** [KNOB3]: one click. / QNT says SNAP.
     - **Do:** turn KNOB 3 right 1
     - **Page:** KEY
 13. **Card:** MIN is the minor scale. / With SNAP, a note that / doesn't fit moves down / to one that does. / The black keys can't / go wrong now.
@@ -113,3 +113,5 @@ still played through: that step counts clicks). Three strips, shown as Today / S
   author: "I think Strip 12 should move to the top". Tried on the simulated FM-1: at the bottom the strip cut the big
   QNT and CHORD in half; at the top it covers only the small row, which the big letters repeat, and SEL 1/2 in the
   corner shows too. So step 11 as well ("Yes, both at the top"), which is where both strips were before the move.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): "right" taken out where the turn icon says it: `[KNOB2] until / SCL says MIN.`, its hint `Two clicks.`, and `[KNOB3]: one click. / QNT says SNAP.`. "Yes, all of them."

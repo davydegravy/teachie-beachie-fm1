@@ -19,19 +19,20 @@
    - **Do:** press FX
    - **Until:** page is INSERT
    - **Robot:** press FX, press FX, press FX, press FX, press FX, press FX, press FX
-5. **Strip top:** [KNOB1] is the TYPE. / Turn it to FUZZ.
-   - **Do:** turn KNOB 1 right 1
+5. **Strip top:** [KNOB1], TYPE: / turn it to FUZZ.
+   - **Do:** turn KNOB 1 right 4
    - **Until:** bass insert is FUZZ
    - **Page:** INSERT
 6. **Reply:** Dirty.
-7. **Strip top:** [KNOB2] is drive: / more dirt or less.
-   - **Do:** turn KNOB 2 right 5
+7. **Strip top:** [KNOB2], DRIVE: / all the way up.
+   - **Do:** turn KNOB 2 right 60
+   - **Until:** bass IA above 120
    - **Page:** INSERT
 8. **Strip top:** [KNOB1], one more click: CRUSH.
    - **Do:** turn KNOB 1 right 1
    - **Until:** bass insert is CRUSH
    - **Page:** INSERT
-9. **Strip top:** Pick the TYPE you like. OFF is fine. / [OCT+] when done.
+9. **Strip top:** Pick a TYPE: [KNOB1]. / OFF is fine. / [OCT+] when done.
    - **OCT+:** Done
    - **Page:** INSERT
 10. **Card:** A filter is a DJ's / favorite trick. // Close it: the song sinks / underwater. Open it: / it bursts back to life.
@@ -40,18 +41,18 @@
     - **OCT+:** Next
 12. **Card:** _The filter knob / Left is LP: only / the low sounds stay. / Right is HP: only / the high sounds stay. / Middle is OFF.
     - **OCT+:** Next
-13. **Strip top:** [FX] and [KNOB1] left: / FILTER goes past LP 40.
-    - **Do:** hold FX, turn KNOB 1 left 5
-    - **Until:** master filter below -40
+13. **Strip top:** [FX] and [KNOB1]: / FILTER past LP 70.
+    - **Do:** hold FX, turn KNOB 1 left 9
+    - **Until:** master filter below -70
     - **Hint:** Hold [FX]. FILTER is / the first dial below.
-14. **Strip top:** [FX] and [KNOB1] right / until FILTER says OFF.
-    - **Do:** hold FX, turn KNOB 1 right 3
+14. **Strip top:** [FX] and [KNOB1] until / FILTER says OFF.
+    - **Do:** hold FX, turn KNOB 1 right 6
     - **Until:** master filter is 0
-15. **Strip top:** Keep turning right: / FILTER goes past HP 40.
-    - **Do:** hold FX, turn KNOB 1 right 5
-    - **Until:** master filter above 40
-16. **Strip top:** [FX] and [KNOB1] left / until FILTER says OFF.
-    - **Do:** hold FX, turn KNOB 1 left 3
+15. **Strip top:** Keep turning [KNOB1]: / FILTER past HP 70.
+    - **Do:** hold FX, turn KNOB 1 right 9
+    - **Until:** master filter above 70
+16. **Strip top:** [FX] and [KNOB1] until / FILTER says OFF.
+    - **Do:** hold FX, turn KNOB 1 left 6
     - **Until:** master filter is 0
 17. **Strip:** Press [HOME].
     - **Do:** press HOME
@@ -150,3 +151,17 @@ the strips keep their sides. Shown whole ("Yes, all of it").
 - **Step 3 stays at the bottom** (asked too): at the top it would cover track 1's row, which the strip talks about.
 - The insert strips stay at the top: the page shows its four values big in the middle, and its name shows under
   them. Still 19 steps.
+
+2026-11-29, on the real FM-1, the second round ("We should have directional buttons any time we can. I think there is
+one in here that doesn't use one"; "How can we make it more dramatic").
+
+- **The drive barely moved:** five clicks of [KNOB2] took DRIVE from 50 to 54 of 100. Now `[KNOB2], DRIVE: / all
+  the way up.`, done at `bass IA above 120`.
+- **FUZZ is four clicks from OFF,** not one (the first is SOFT): the Do says 4, so the frame fills to the screen.
+  `[KNOB1], TYPE: / turn it to FUZZ.`
+- **The filter goes further:** past LP 70 and HP 70, where it stopped at 40 (heard as sound files from the simulated
+  FM-1). "The new settings are extreme, but I think that is good, the kids will really hear the difference."
+- **Every strip names its knob, with its turn icon,** and no "left" or "right": `[FX] and [KNOB1]: / FILTER past LP
+  70.`, `Keep turning [KNOB1]: / FILTER past HP 70.` (it named no knob), `Pick a TYPE: [KNOB1]. / OFF is fine. /
+  [OCT+] when done.` "Yes all of it."
+

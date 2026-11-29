@@ -140,6 +140,7 @@ class FM1:
         t = lambda s: s.encode("ascii", "replace") + b"\0"
         if "@" in words and not self.has_lessons():                     # (no lessons on this FM-1: SLOOP's own letters, which have no pictures)
             import re; words = re.sub(r"\[@(\d*)\]", lambda m: "[BLACK %s]" % m.group(1) if m.group(1) else "[BLACK]", words)
+            words = re.sub(r" [{}|]\]", "]", words)                         # (and no turn pictures)
         return self.guide(1, bytes([1 | (2 if big else 0) | strip << 2]) + t(words) + t(left) + t(right))
     def has_lessons(self):
         """the lessons are on this FM-1 (so its cards are drawn in their font, pictures and all); asked once"""

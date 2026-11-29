@@ -2,11 +2,11 @@
 
 - **Part:** 3, effects and sound
 - **The idea:** a fill says "something new is coming".
-- **The learner does:** plays a fill by hand, marks a note so it only plays in a fill, and plays a drum roll.
+- **The learner does:** drops in a fill with one press, and plays a drum roll.
 - **Got it when:** they drop a fill in at the end of a bar, on purpose.
 - **Song:** HOUSE ONE, section C, its first bar. Four snares have been added that only play in a fill.
 - **Style in the end:** trap (hat rolls and fills)
-- **Tied to the song:** the fill snares in boxes 13 to 16, and box 12 for the learner's own.
+- **Tied to the song:** the fill snares in boxes 13 to 16.
 
 ## Steps
 
@@ -18,59 +18,24 @@
    - **Until:** playing
 4. **Card:** This beat hides four / snares, on [13] to [16]. // They only play / in a fill.
    - **OCT+:** Next
-5. **Strip:** Hold [GLO] and hold [11]: / the snares play.
-   - **Do:** hold GLO, long box 11
-   - **Until:** fill on
-6. **Strip:** Again, when the light / reaches [13].
-   - **Do:** hold GLO, long box 11
-   - **Until:** fill on
-7. **Card:** [GLO] + [12] is easier. // It plays the fill for / one whole bar, then / stops by itself.
-   - **OCT+:** Next
-8. **Strip:** Hold [GLO], tap [12].
+5. **Strip:** Hold [GLO], tap [12]: / a fill.
    - **Do:** hold GLO, tap box 12
-   - **Wait:** 2 bars
-9. **Card:** Now a fill note / of your own. // A note can be marked / to play only in a fill.
+6. **Card:** The fill plays for one / bar, then stops by itself. // Drop one in just / before a new part.
    - **OCT+:** Next
-10. **Strip:** Let go of [GLO]. / Pick the high tom: tap / [BLACK 7] until TOM H.
-    - **Do:** tap black 7
-    - **Until:** drums picked TOM H
-    - **Hint:** Tap [BLACK 7] until / the top says TOM H.
-    - **Page:** STEPS
-11. **Strip:** Tap [12]: a tom in box 12.
-    - **Do:** tap box 12
-    - **Until:** drums has TOM H on box 12
-    - **Page:** STEPS
-12. **Card:** _The note's sheet / Hold [OCT+]: a sheet / opens for the tom in / box 12. // [KNOB1] picks a line. / [OCT+] changes it. / [OCT-] closes the sheet.
-    - **OCT+:** Next
-13. **Strip:** Hold [OCT+] until / the top says SHEET.
-    - **Do:** hold OCT+, wait 1
-    - **Until:** says SHEET
-    - **Page:** STEPS
-14. **Strip top:** Turn [KNOB1] until / LINE says FILL. / Then [OCT+] once.
-    - **Do:** turn KNOB 1 right 2, press OCT+
-    - **Until:** drums has 5 fill notes or more
-    - **Hint:** [KNOB1]: LINE says FILL. / Then press [OCT+] once.
-    - **Hint:** Top says NO FILL? / [OCT+] twice more.
-    - **Page:** STEPS
-15. **Card:** FILL. It worked. // The tom now plays / only in a fill.
-    - **OCT+:** Next
-16. **Strip top:** [OCT-] closes the sheet.
-    - **Do:** press OCT-
-    - **Page:** STEPS
-17. **Strip:** Hear it: hold [GLO], / tap [12].
-    - **Do:** hold GLO, tap box 12
-    - **Wait:** 2 bars
-18. **Card:** A roll is one drum, / repeated fast. // Hold [ARP]: the white / keys play the drums. / Hold one: it rolls.
-    - **OCT+:** Next
-19. **Strip:** Hold [ARP], hold [5]: / a hat roll.
+7. **Strip:** Another fill: / hold [GLO], tap [12].
+   - **Do:** hold GLO, tap box 12
+8. **Card:** A drum roll: one drum, / over and over, fast. / Drrrrrrr! // Hold [ARP], then hold / a white key to hear it.
+   - **OCT+:** Next
+9. **Strip:** Hold [ARP], hold [5]: / a hat roll.
+   - **Do:** hold ARP, long box 5
+10. **Strip top:** Faster: hold [ARP], / turn [KNOB1].
+    - **Do:** hold ARP, turn KNOB 1 right 2
+11. **Strip:** Hear it: hold [ARP], / hold [5].
     - **Do:** hold ARP, long box 5
-20. **Strip top:** Speed: [ARP] + [KNOB1]. / Hear it: [ARP] + [5]. / [OCT+] when done.
-    - **OCT+:** Done
-    - **Robot:** hold ARP, turn KNOB 1 right 1, long box 5, let go
-21. **Strip:** Press [PLAY] to stop.
+12. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-22. **Card:** _Fills and rolls / Fill: [GLO] + [11] or [12]. / Fill note: hold [OCT+], / LINE to FILL, [OCT+]. / Roll: [ARP] + a key.
+13. **Card:** _Fills and rolls / Fill: hold [GLO], tap [12]. / Roll: hold [ARP] + a key. / Faster: hold [ARP], / turn [KNOB1].
     - **OCT+:** Done
 
 ## Screens
@@ -83,29 +48,12 @@ The lesson's cards and strips in order, from the robot's run on the simulated FM
 
 - A fill does nothing unless some notes are marked FILL. That is why the lesson hides four snares in the beat
   first.
-- With [GLO] held the screen is the MIX page: key 11 is the fill while it is held (its FILL tile lights), key 12 the
-  fill for one whole bar. The other keys there mute and solo, which is why step 10 starts with "Let go of [GLO]".
-- The fill note is made on the note's sheet (SLOOP 3.4.2), one move at a time, with nothing held while something
-  else is pressed (steps 10 to 16):
-  - `[BLACK 7]` picks the tom: TOM L on the first tap, TOM H on the second. The top of the screen names it.
-  - A tap on key 12 puts the tom in box 12, in silence, and leaves the cursor there.
-  - [OCT+] held for half a second opens the sheet of the note under the cursor. The top says `SHEET 12 TOM H`; the
-    bottom shows LINE, the line's value, OCT+ and OCT- CLOSE.
-  - [KNOB1] picks the line: RATCHET, NUDGE, FILL, MOVE, COPY, DELETE. FILL is two clicks to the right.
-  - [OCT+] changes the line shown. On FILL each press moves on: NORMAL, FILL (`FILL: ONLY IN A FILL`), NO FILL, and
-    round again. Pressed twice it says NO FILL, the note plays except in a fill; two more presses bring FILL back.
-  - [OCT-] closes the sheet.
-- The sheet has lines past FILL: MOVE, COPY, DELETE. [OCT+] on one of those changes the note itself. If the tom is
-  gone or has moved: [OCT-] to close, tap [12] again with TOM H picked, and start again from step 13. The FM-1's
-  SHOW ME only moves the lesson on here; it does not make the mark.
-- The sheet belongs to the box tapped last. If the learner tapped another box after key 12, the sheet is that
-  box's: the top names the box and the drum.
-- The card in step 15 takes [OCT+] for itself, so a press too many does not move FILL on to NO FILL. The sheet is
-  still open under it; step 16 closes it.
-- Marking a box marks every drum in it: the hat on box 12 becomes a fill note with the tom. That is SLOOP's rule.
-- A step that waits for a fill or an effect does not go by on one still held from the step before: the learner
-  has to let go and do it again.
+- With [GLO] held the screen is the MIX page: key 12 is the fill for one whole bar, then it stops by itself. (Key 11
+  is a fill only while it is held; since 2026-11-29 the lesson leaves it out.) The other keys there mute and solo.
 - The lesson cannot see key 12's one-bar fill, only that the key was pressed.
+- Making a fill note of one's own (the note's sheet: [OCT+] held on a box, [KNOB1] to FILL, [OCT+]) was taken out of
+  the course on 2026-11-29, as too hard for a beginner. If a learner asks, it is in `docs/GUIDE.md`; do not teach it
+  ahead of them.
 - With [ARP] held on the drums the screen is the ROLL page: the drums' names on sixteen tiles. The white keys play
   the drums there and write no box; one held rolls. RATE, the roll's speed, is [KNOB1]. The roll is live: it is
   heard, and it is written down only if REC is on.
@@ -228,3 +176,20 @@ Shown whole ("Yes, all of it").
 - **The last card:** `Fill note: hold [OCT+], / LINE to FILL, [OCT+].` (was `Fill note: / [SEQ] + a key + [OCT+].`).
 - The setup picks the kick, so the top says KICK at the start. Still as it was: marking box 12 also marks the hat in
   it. 22 steps (were 20).
+
+2026-11-29, on the real FM-1, the second round: rebuilt.
+
+- The course's author: "Again when the light reaches 13, again what?"; "This lesson is so bad, it's even worse than
+  before ... It's more important to make it understandable than to teach to try to teach them fills and confuse
+  them. Fills are so complicated if we cannot explain it in an easy way we should remove fills entirely."
+- **Kept:** the one-press fill only (`Hold [GLO], tap [12]: / a fill.`, a card `The fill plays for one / bar, then
+  stops by itself. // Drop one in just / before a new part.`, and `Another fill: / hold [GLO], tap [12].`), on the four
+  snares the song already hides; and the rolls, with the speed as its own step (`Faster: hold [ARP], / turn
+  [KNOB1].`) and `Hear it: hold [ARP], / hold [5].`
+- **Gone:** the fill held with [GLO] and [11] ("Again, when the light reaches [13]"), and the fill note of one's own
+  (the tom, the note's sheet, LINE to FILL). 13 steps, were 22. "Yes, draft it"; then all of it.
+- **The roll's card, for children** ("I don't think my kids will understand this"), the author's pick of three: `A
+  drum roll: one drum, / over and over, fast. / Drrrrrrr! // Hold [ARP], then hold / a white key to hear it.`
+- The cheat sheet: `_Fills and rolls / Fill: hold [GLO], tap [12]. / Roll: hold [ARP] + a key. / Faster: hold [ARP], /
+  turn [KNOB1].`
+

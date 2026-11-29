@@ -21,15 +21,16 @@
    - **OCT+:** Next
 5. **Card:** _A second pattern / Change the beat a little. / Then save it into / pattern 2. // Pattern 1 stays / as it was saved.
    - **OCT+:** Next
-6. **Strip:** Press [SEQ] for / the drum grid.
+6. **Strip:** Tap [SEQ] until the / top says DRUMS.
    - **Do:** press SEQ
    - **Until:** page is STEPS
+   - **Hint:** Tap [SEQ] again: / its pages take turns.
 7. **Strip:** Extra kicks: [8] and [16].
    - **Do:** tap box 8 16
    - **Until:** drums has KICK on boxes 8 16
    - **Hint:** Tap the blinking keys.
    - **Page:** STEPS
-8. **Strip:** Hold [SAVE] + [2] until / the top says SAVED.
+8. **Strip:** Hold [SAVE] and hold [2] / until the top says SAVED.
    - **Do:** hold SAVE, long box 2
    - **Until:** drums pattern 2 has notes and drums on pattern 1 and drums has 20 notes or more
    - **Hint:** No sound? Hold [SAVE], / tap [1]: the beat is back. / Then the kicks, and save.
@@ -41,15 +42,15 @@
 11. **Strip:** Hold [SAVE], tap [1]. / It waits for the bar's end.
     - **Do:** hold SAVE, tap box 1
     - **Until:** drums has no KICK on boxes 8 16
-12. **Strip:** And to pattern 2: / [SAVE] + [2].
+12. **Strip:** And to pattern 2: / hold [SAVE], tap [2].
     - **Do:** hold SAVE, tap box 2
     - **Until:** drums on pattern 2
-13. **Strip:** Switch as you like. / [OCT+] when done.
+13. **Strip:** Switch: hold [SAVE], / tap [1] or [2]. / [OCT+] when done.
     - **OCT+:** Done
 14. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-15. **Card:** _Patterns / Go to one: / [SAVE] + its key. / Save into one: / [SAVE] + hold its key. // A change not saved is / gone when you switch.
+15. **Card:** _Patterns / Hold [SAVE], then: / Tap a key: go there. / Hold a key: save into it. // A change not saved is / gone when you switch.
     - **OCT+:** Done
 
 ## Screens
@@ -111,3 +112,12 @@ it").
 - **The last card:** `_Patterns / Go to one: / [SAVE] + its key. / Save into one: / [SAVE] + hold its key. // A change
   not saved is / gone when you switch.`
 - 15 steps (were 17).
+
+2026-11-29, on the real FM-1, the second round ("This did not go well, whenever we need to hold a key you need to say
+hold"; "It gets stuck at and to pattern 2 need to say hold").
+
+- `Hold [SAVE] and hold [2] / until the top says SAVED.`, `And to pattern 2: / hold [SAVE], tap [2].`, the free step
+  `Switch: hold [SAVE], / tap [1] or [2]. / [OCT+] when done.`, and the cheat sheet with the hold said once at the top:
+  `_Patterns / Hold [SAVE], then: / Tap a key: go there. / Hold a key: save into it.` ("Yes, all of it").
+- The drum grid as in lesson 6: `Tap [SEQ] until the / top says DRUMS.`
+

@@ -20,50 +20,53 @@
    - **Do:** turn SELECT right 3
    - **Until:** tempo above 135
    - **Hint:** Keep turning, past 135.
-5. **Strip:** Now left. Slow it down, below 90.
+5. **Strip:** Slow it down: / [SELECT] below 90.
    - **Do:** turn SELECT left 3
    - **Until:** tempo below 90
 6. **Reply:** Slow jam.
-7. **Strip:** Back to about 122, where this song lives.
+7. **Strip:** [SELECT] back to 122, / where this song lives.
    - **Do:** turn SELECT right 3
    - **Until:** tempo above 117 and tempo below 127
 8. **Card:** Now the oops. // We will make a mess / on purpose. / Then take it back.
    - **OCT+:** Next
-9. **Strip:** Press [SEQ] for the drum grid.
+9. **Card:** [SEQ] opens the boxes / of the selected track. // With drums selected, / it opens the drum grid.
+   - **OCT+:** Next
+10. **Strip:** Tap [SEQ] until the / top says DRUMS.
    - **Do:** press SEQ
    - **Until:** page is STEPS
-10. **Strip:** Tap [KEY 2], [6] and [10].
+   - **Hint:** Tap [SEQ] again: / its pages take turns.
+11. **Strip:** Tap [KEY 2], [6] and [10].
     - **Do:** tap box 2 6 10
     - **Until:** drums has KICK on boxes 2 6 10
-11. **Strip:** Kicks in the wrong places. Ouch.
+12. **Strip:** Kicks in the wrong places. Ouch.
     - **Wait:** 2 bars
-12. **Card:** Undo takes back / your last move. // To undo, hold [EDIT] / and press [OCT-].
+13. **Card:** Undo takes back / your last move. // To undo, hold [EDIT] / and press [OCT-].
     - **OCT+:** Next
-13. **Strip:** Hold [EDIT] and press [OCT-].
+14. **Strip:** Hold [EDIT] and press [OCT-].
     - **Do:** hold EDIT, press OCT-
     - **Until:** says UNDONE
-14. **Strip:** One kick gone. Undo twice more.
+15. **Strip:** One kick gone. Undo twice more.
     - **Do:** hold EDIT, press OCT-, press OCT-
     - **Until:** drums has no KICK on boxes 2 6 10
     - **Hint:** Hold [EDIT], press [OCT-]. Once for each kick.
-15. **Reply:** All back.
-16. **Card:** Undo will remember / your last 3 moves. / Went too far? / To redo hold [EDIT] / and press [OCT+].
+16. **Reply:** All back.
+17. **Card:** Undo will remember / your last 3 moves. / Went too far? / To redo hold [EDIT] / and press [OCT+].
     - **OCT+:** Next
-17. **Card:** Save keeps your work / when the FM-1 is / switched off. // SLOOP also saves by / itself when the music / is stopped.
+18. **Card:** Save keeps your work / when the FM-1 is / switched off. // SLOOP also saves by / itself when the music / is stopped.
     - **OCT+:** Next
-18. **Strip top:** Press [SAVE] twice: / the PROJECT page.
+19. **Strip top:** Press [SAVE] twice: / the PROJECT page.
     - **Do:** press SAVE twice
     - **Until:** page is PROJECT
     - **Hint:** Press [SAVE] until the / bottom corner says / PROJECT.
-19. **Strip top:** Turn [KNOB1]: SAVE.
+20. **Strip top:** Turn [KNOB1]: SAVE.
     - **Do:** turn KNOB 1 right 1
     - **Until:** says only PROJECT SAVED
-    - **Hint:** One click to the right.
-20. **Setup:** page TRACKS
-21. **Strip:** Press [PLAY] to stop.
+    - **Hint:** [KNOB1]: one click.
+21. **Setup:** page TRACKS
+22. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-22. **Card:** Tempo: [SELECT]. / Undo: [EDIT] + [OCT-]. / Redo: [EDIT] + [OCT+]. / Save: [SAVE] twice, / then [KNOB1]. // Now nothing can / go wrong.
+23. **Card:** Tempo: [SELECT]. / Undo: [EDIT] + [OCT-]. / Redo: [EDIT] + [OCT+]. / Save: [SAVE] twice, / then [KNOB1]. // Now nothing can / go wrong.
     - **OCT+:** Done
 
 ## Screens
@@ -129,3 +132,16 @@ The whole lesson was shown at once ("Yes, all of it").
   FM-1 saves by itself when the music is stopped and untouched for about two and a half seconds, and then says
   `PROJECT SAVED (AUTO)`; the step took that for the learner's own save and ended without [KNOB1] being turned.
   The music plays during this lesson's save, so it could only happen if the learner stopped it.
+
+2026-11-29, on the real FM-1 (the trial on SLOOP 3.4.2).
+
+- **[SEQ] did not always open the drum grid** ("It says press seq for the drum grid--this does not work seq doesn't
+  always go to drum grid ... We need to do a better job of explaining how seq works it will step into the highlighted
+  track"). [SEQ] opens the selected track's page, and the one of its pages shown last: lesson 4 leaves the drums on
+  their kit's pages. A new card, in the course's author's words: `[SEQ] opens the boxes / of the selected track. //
+  With drums selected, / it opens the drum grid.` The strip: `Tap [SEQ] until the / top says DRUMS.`, its hint `Tap
+  [SEQ] again: / its pages take turns.`
+- **The turn icons** in every knob's frame (added when the lesson is read: `tutorial/tp/lesson.py`, `turn_icons`), so
+  "left" goes: `Slow it down: / [SELECT] below 90.`, `[SELECT] back to 122, / where this song lives.`, and the save's
+  hint `[KNOB1]: one click.` ("Yes, all of it"; the card "With drums selected").
+- 23 steps (were 22): from old step 9 on, add one.

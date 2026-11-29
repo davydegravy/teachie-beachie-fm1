@@ -42,35 +42,35 @@
     - **Do:** tap A3
     - **Robot:** turn KNOB 1 right 2, tap A3
     - **Until:** bass has notes on boxes 1 4
-    - **Hint:** Turn [KNOB1] until STEP / says 4. Then play [KEY 3].
+    - **Hint:** [KNOB1] until STEP / says 4. Then [KEY 3].
     - **Page:** NOTES
 11. **Strip top:** [KNOB1] to step 7: [3].
     - **Do:** tap A3
     - **Robot:** turn KNOB 1 right 2, tap A3
     - **Until:** bass has notes on boxes 1 4 7
-    - **Hint:** Turn [KNOB1] until STEP / says 7. Then play [KEY 3].
+    - **Hint:** [KNOB1] until STEP / says 7. Then [KEY 3].
     - **Page:** NOTES
 12. **Strip top:** [KNOB1] to step 11: [3].
     - **Do:** tap A3
     - **Robot:** turn KNOB 1 right 3, tap A3
     - **Until:** bass has notes on boxes 1 4 7 11
-    - **Hint:** Turn [KNOB1] until STEP / says 11. Then play [KEY 3].
+    - **Hint:** [KNOB1] until STEP / says 11. Then [KEY 3].
     - **Page:** NOTES
 13. **Strip top:** [KNOB1] to step 14: [3].
     - **Do:** tap A3
     - **Robot:** turn KNOB 1 right 2, tap A3
     - **Until:** bass has notes on boxes 1 4 7 11 14
-    - **Hint:** Turn [KNOB1] until STEP / says 14. Then play [KEY 3].
+    - **Hint:** [KNOB1] until STEP / says 14. Then [KEY 3].
     - **Page:** NOTES
 14. **Reply:** Good.
 15. **Card:** One note on five steps is / already a bass line. // Now a second note: / a higher A, on [KEY 10].
     - **OCT+:** Next
     - **Keys:** silent
-16. **Strip top:** [KNOB1] to step 16: [10].
+16. **Strip top:** [KNOB1] to 16: [10].
     - **Do:** tap A4
     - **Robot:** turn KNOB 1 right 1, tap A4
     - **Until:** bass has notes on box 16
-    - **Hint:** Turn [KNOB1] until STEP / says 16. Then [KEY 10].
+    - **Hint:** [KNOB1] until STEP / says 16. Then [KEY 10].
     - **Page:** NOTES
 17. **Card:** _Bass and kick / The kick is on / 1, 5, 9 and 13. / Your bass is on 1 too, / then lands in between. // That is what makes / it groove.
     - **OCT+:** Next
@@ -183,3 +183,12 @@ The lesson's cards and strips in order, from the robot's run on the simulated FM
 - **The bass could not be heard** ("I can't hear the bass at all"): the drums, as lesson 5's note says; lowered in
   the song.
 - 23 steps (were 21): from old step 12 on, add two.
+
+2026-11-29, on the real FM-1, the second round ("It's not using directional button for Knob1 to get to step 4").
+
+- **The turn icon in [KNOB1]'s frame** on every note step, added when the lesson is read. The frame still does not fill
+  on the STEP dial: that waits for the lesson to read the dial (firmware).
+- **The hints, shorter, to fit with the icon:** `[KNOB1] until STEP / says 11. Then [KEY 3].` (were `Turn [KNOB1] until
+  STEP / says 11. Then play [KEY 3].`), on the five note steps.
+- **The last note's strip on one line:** `[KNOB1] to 16: [10].` (the course's author's choice; with the icon,
+  `... to step 16: [10].` put [10] on a line of its own). "I like everything else, this looks great."

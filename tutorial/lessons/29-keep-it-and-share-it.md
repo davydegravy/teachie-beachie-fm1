@@ -35,7 +35,7 @@
    - **Wait:** 2 bars
 10. **Card:** LOAD brings back / what you saved. // It asks if you are sure: / turn two clicks.
     - **OCT+:** Next
-11. **Strip:** [KNOB3], LOAD: / two clicks right.
+11. **Strip:** [KNOB3], LOAD: / two clicks.
     - **Do:** turn KNOB 3 right 2
     - **Until:** drums has 4 notes or more
     - **Hint:** Top says AGAIN? / One more click, quickly.
@@ -107,3 +107,5 @@ held with keys 1 and 5), which nothing on the screen names any more. It now teac
   (AUTO)`; a step waiting for `says PROJECT SAVED` took that for the learner's save. Played on the simulated FM-1 with
   lesson 23 as it was: a learner who changed the beat and then only waited at `Turn [KNOB1]: SAVE.` was moved on,
   both ways. The same line is changed in lessons 6, 7, 15 and 23.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): `[KNOB3], LOAD: / two clicks.`. "Yes, all of them."

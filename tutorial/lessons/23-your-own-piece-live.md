@@ -10,40 +10,35 @@
 ## Steps
 
 1. **Setup:** song HOUSE ONE section C, 1 bar; track drums; pick KICK; page STEPS
-2. **Card:** Part 3 ends with a show. // You build a second / pattern and a fill. / Then you play it all live.
+2. **Card:** Part 3 ends with a show. // You build a second / pattern. Then you play / it all live.
    - **OCT+:** Go
-3. **Card:** _Your show controls / Pattern: [SAVE] + a key. / Fill note: hold [OCT+], / LINE to FILL, [OCT+]. / Fill: [GLO] + [12]. / Effects: [FX] + a key.
+3. **Card:** _Your show controls / Pattern: hold [SAVE], / tap a key. / Fill: hold [GLO], tap [12]. / Effects: hold [FX] + a key.
    - **OCT+:** Start
-4. **Strip:** Change the beat a little. / [OCT+] when ready.
+4. **Strip:** Change the beat: add or / take away a few boxes. / [OCT+] when ready.
    - **OCT+:** Ready
    - **Robot:** tap box 3
-5. **Strip top:** Now mark one note / as a fill note.
-   - **Until:** drums has 1 fill notes or more
-   - **Hint:** Tap a box. Hold [OCT+]. / [KNOB1]: LINE says FILL. / Then [OCT+] once.
-   - **Hint:** Top says NO HIT HERE? / The box is empty now. / [OCT-], then tap it again.
-   - **Robot:** tap box 7, hold OCT+, wait 1, let go, turn KNOB 1 right 2, press OCT+, wait 0.4, press OCT-
-6. **Strip:** Save it into pattern 2: / hold [SAVE] + [2] until / the top says SAVED.
+5. **Strip:** Save it into pattern 2: / hold [SAVE] and hold [2] / until the top says SAVED.
    - **Do:** hold SAVE, long box 2
    - **Until:** 2 patterns or more
    - **Hint:** Keep holding both until / the top says SAVED.
    - **Hint:** No sound? Hold [SAVE], / tap [1]: the beat is back. / Then change it and save.
    - **Robot:** hold SAVE, hold box 2, wait 2.2, let go, wait 1
-7. **Card:** Now play it live. // Change patterns, drop in / fills, play the effects. / A minute or so, / like a show.
+6. **Card:** Now play it live. // Change patterns, drop in / fills, play the effects. / A minute or so, / like a show.
    - **OCT+:** Go
-8. **Setup:** play
-9. **Strip:** Play your live show. / [OCT+] when it's over.
+7. **Setup:** play
+8. **Strip:** Play your live show. / [OCT+] when it's over.
    - **OCT+:** The end
-10. **Setup:** page TRACKS; stop
-11. **Strip top:** Save it: [SAVE] twice.
+9. **Setup:** page TRACKS; stop
+10. **Strip top:** Save it: [SAVE] twice.
     - **Do:** press SAVE twice
     - **Until:** page is PROJECT
     - **Hint:** Press [SAVE] until the / bottom corner says / PROJECT.
-12. **Strip top:** Turn [KNOB1]: SAVE.
+11. **Strip top:** Turn [KNOB1]: SAVE.
     - **Do:** turn KNOB 1 right 1
     - **Until:** says only PROJECT SAVED
-    - **Hint:** One click to the right.
-13. **Setup:** page TRACKS
-14. **Card:** Part 3 is done. // Now you can play / the FM-1 live. // Next: make a song.
+    - **Hint:** [KNOB1]: one click.
+12. **Setup:** page TRACKS
+13. **Card:** Part 3 is done. // Now you can play / the FM-1 live. // Next: make a song.
     - **OCT+:** Done
 
 ## Screens
@@ -129,3 +124,19 @@ whole ("Yes, all of it").
   `PROJECT SAVED (AUTO)`; the step took that for the learner's own save and ended without [KNOB1] being turned.
   This lesson stops the music before its save, and it was the one tested: a learner who changed the beat during the
   show and then only waited at `Turn [KNOB1]: SAVE.` was moved on, both ways.
+
+2026-11-29, on the real FM-1, the second round ("This is now the worst lesson. Not good because it's the end of part 3.").
+
+- **The fill note taken out** ("I don't like the fills they are so complicated and frustrating I think it would be
+  better not to include it in this lesson"; "When it says now mark one note as a fill note it should tell me how";
+  "A hint says No Hit Here ... I can't see the top"; "It never came and asked me if it could do it for me I was stuck
+  and I needed to turn off the FM-1 to get through it"). The step had no Do, and the FM-1 offers to do a step only
+  when it has one: after its hints nothing came. With it go the card's two lines on fill notes. The one-press fill
+  stays.
+- **Hold said wherever something is held:** `Pattern: hold [SAVE], / tap a key. / Fill: hold [GLO], tap [12]. /
+  Effects: hold [FX] + a key.`, and `Save it into pattern 2: / hold [SAVE] and hold [2] / until the top says SAVED.`
+  ("If a user accidentally holds SAVE and Taps 2 it goes into 2 the strip still tells them to try to Save"; the
+  hint `No sound? Hold [SAVE], / tap [1]: the beat is back.` stays.)
+- **A clear first job:** `Change the beat: add or / take away a few boxes. / [OCT+] when ready.` The save's hint
+  `[KNOB1]: one click.` 13 steps, were 14. "Yes, all of it."
+

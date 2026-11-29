@@ -17,61 +17,66 @@
 3. **Strip:** Press [PLAY]. Track 4, the pad, is chosen.
    - **Do:** press PLAY
    - **Until:** playing
-4. **Strip top:** [LFO] until the bottom / corner says LFO DEST.
+4. **Setup:** solo pad
+5. **Strip:** Only the pad plays now, / so you can hear it.
+   - **Wait:** 4 seconds
+6. **Strip top:** [LFO] until the bottom / corner says LFO DEST.
    - **Do:** press LFO
    - **Until:** page is LFO 2
    - **Robot:** press LFO, press LFO, press LFO
-5. **Strip:** [KNOB2], FLT: up.
-   - **Do:** turn KNOB 2 right 5
-   - **Until:** pad LFLT above 30
+7. **Strip:** [KNOB2], FLT: / all the way up.
+   - **Do:** turn KNOB 2 right 63
+   - **Until:** pad LFLT above 60
    - **Page:** LFO 2
-6. **Reply:** It wobbles.
-7. **Strip top:** [LFO] until the bottom / corner says LFO 1/3.
+8. **Reply:** It wobbles.
+9. **Strip top:** [LFO] until the bottom / corner says LFO 1/3.
    - **Do:** press LFO
    - **Until:** page is LFO
    - **Robot:** press LFO, press LFO, press LFO
-8. **Strip:** [KNOB1], RATE: try it.
+10. **Strip:** [KNOB1], RATE: try it.
    - **Do:** turn KNOB 1 right 5
    - **Until:** pad LRATE changed
    - **Page:** LFO
-9. **Card:** Now the arpeggiator. // Hold a chord, and it plays / its notes one by one. // It's the sparkle in / video-game music.
+11. **Setup:** unmute; mute lead
+12. **Reply:** The whole song again.
+13. **Card:** Now the arpeggiator. // Hold a chord, and it plays / its notes one by one. // It's the sparkle in / video-game music.
    - **OCT+:** Next
-10. **Strip:** [ALGORITHM] to track 2.
+14. **Strip:** [ALGORITHM] to / track 2: the lead.
     - **Do:** turn ALGORITHM left 2
     - **Until:** track is lead
-11. **Strip:** Press [ARP].
+15. **Strip:** Press [ARP].
     - **Do:** press ARP
     - **Until:** page is ARP
-12. **Strip:** [KNOB1]: 3 clicks. UPDN.
+16. **Strip:** [KNOB1] to UPDN.
     - **Do:** turn KNOB 1 right 3
     - **Page:** ARP
-13. **Strip:** Hold the three / blinking keys together.
+17. **Strip:** Hold the three / blinking keys together.
     - **Do:** hold A3, hold C4, hold E4
     - **Until:** played 3 keys
     - **Page:** ARP
-14. **Card:** Remember the run / from lesson 1, too / fast for hands? // Make the arp / faster and wider.
+18. **Card:** Remember the run / from lesson 1, too / fast for hands? // Make the arp / faster and wider.
     - **OCT+:** Next
-15. **Strip:** [KNOB2]: 2 clicks. 1/32.
+19. **Strip:** [KNOB2] to 1/32.
     - **Do:** turn KNOB 2 right 2
     - **Page:** ARP
-16. **Strip:** [KNOB3]: 1 click. OCT 2.
+20. **Strip:** [KNOB3] to OCT 2.
     - **Do:** turn KNOB 3 right 1
     - **Page:** ARP
-17. **Strip:** Hold the same / three keys again.
+21. **Strip:** Hold the same / three keys again.
     - **Do:** hold A3, hold C4, hold E4
     - **Until:** played 3 keys
     - **Page:** ARP
-18. **Card:** Nobody can play that / by hand. // You just did.
+22. **Card:** Nobody can play that / by hand. // You just did.
     - **OCT+:** Next
-19. **Strip:** Hold other keys. / Try chords. / [OCT+] when done.
+23. **Strip:** Hold other keys. / Try chords. / [OCT+] when done.
     - **OCT+:** Done
-20. **Strip:** Press [HOME].
+24. **Strip:** Press [HOME].
     - **Do:** press HOME
     - **Until:** page is TRACKS
-21. **Strip:** Press [PLAY] to stop.
+25. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-22. **Card:** Wobble: [LFO]. / Arpeggio: [ARP]. // A sequencer never / gets tired.
+26. **Card:** Wobble: [LFO]. / Arpeggio: [ARP]. // A sequencer never / gets tired.
     - **OCT+:** Done
 
 ## Screens
@@ -117,3 +122,13 @@ and UPDN are 3.4.2's names too. The strips change sides. Shown whole ("Yes, all 
   [LFO] until the bottom` is 222 px and wraps, so the line starts with the button, as in lesson 21. The corner says
   `LFO DEST 3/3` in full; with the `3/3` the line is 219 px and wraps, and no other page has DEST in its name.
 - Still 22 steps.
+
+2026-11-29, on the real FM-1, the second round ("I don't hear the wobble how can we make it more dramatic").
+
+- **The pad alone for the wobble:** `Only the pad plays now, / so you can hear it.` (the setup solos it), and after the
+  RATE `The whole song again.`
+- **The wobble all the way:** `[KNOB2], FLT: / all the way up.`, done at `pad LFLT above 60` (was 30). Measured on the
+  simulated FM-1: the pad's brightness swings between about 700 and 1,800 Hz, where it swung between 500 and 800.
+- **The arp's strips name where to stop,** the icon giving the way: `[KNOB1] to UPDN.`, `[KNOB2] to 1/32.`, `[KNOB3]
+  to OCT 2.`, `[ALGORITHM] to / track 2: the lead.` 26 steps, were 22. "Yes, all of it."
+

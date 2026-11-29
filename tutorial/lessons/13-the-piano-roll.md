@@ -24,14 +24,14 @@
 5. **Card:** _The piano roll / It shows your notes / as green lines. / Left to right is time. / Higher up: a higher note. / The longer the line, / the longer the note.
    - **OCT+:** Next
    - **Keys:** silent
-6. **Card:** [KNOB1] walks left and / right along the steps. / Its dial says which / step you are on. // The wrong note is / at step 7.
+6. **Card:** [KNOB1] walks along / the steps. Its dial says / which step you are on. // The wrong note is / at step 7.
    - **OCT+:** Next
    - **Keys:** silent
 7. **Strip top:** [KNOB1] to step 7.
    - **Do:** turn KNOB 1 right 6
    - **Page:** NOTES
    - **Keys:** silent
-8. **Strip top:** [KNOB2]: one click left.
+8. **Strip top:** [KNOB2]: one click.
    - **Do:** turn KNOB 2 left 1
    - **Until:** lead has C5 on box 7
    - **Page:** NOTES
@@ -115,3 +115,5 @@ first now. Shown as Today / Suggested ("Yes, all of it"):
   ([OCT+] held) is a held button with its own meanings for the knobs, on top of the three fixes the lesson has; the
   zoom changes nothing useful on a bar of 16 steps. Both are in the notes for the AI assistant. If the sheet is wanted
   later, its natural exercise is a note one step late, moved back: about four more steps, not built.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): the card `[KNOB1] walks along / the steps. Its dial says / which step you are on.` (it said "left and right"), and `[KNOB2]: one click.`. "Yes, all of them."

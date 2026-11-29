@@ -20,43 +20,47 @@
    - **Do:** press FX
    - **Until:** page is SENDS
    - **Robot:** press FX, press FX, press FX, press FX, press FX, press FX, press FX
-5. **Strip:** [KNOB3], DLY: echo. / Turn it up.
+5. **Strip top:** There: the corner says / FX 1/7, the FX page.
+   - **Wait:** 3 seconds
+6. **Strip:** [KNOB3], DLY: echo. / Turn it up.
    - **Do:** turn KNOB 3 right 5
    - **Until:** lead delay above 50
    - **Page:** SENDS
-6. **Strip:** [KNOB4], REV: reverb. / Turn it up.
+7. **Strip:** [KNOB4], REV: reverb. / Turn it up.
    - **Do:** turn KNOB 4 right 5
    - **Until:** lead reverb above 55
    - **Page:** SENDS
-7. **Card:** Too much of both / turns to mud. // Pull the reverb back / until the tune is clear.
+8. **Card:** Too much of both / turns to mud. // Pull the reverb back / until the tune is clear.
    - **OCT+:** Next
-8. **Strip:** [KNOB4] down past 30.
+9. **Strip:** [KNOB4] down past 30.
    - **Do:** turn KNOB 4 left 5
    - **Until:** lead reverb below 30
    - **Page:** SENDS
-9. **Card:** The echo has a page / of its own. // It is called DLY.
+10. **Card:** The echo has a page / of its own. // It is called DLY.
    - **OCT+:** Next
-10. **Strip top:** Tap [FX] until the bottom / corner says DLY 6/7.
+11. **Strip top:** Tap [FX] until the bottom / corner says DLY 6/7.
     - **Do:** press FX
     - **Until:** page is DELAY
     - **Robot:** press FX, press FX, press FX, press FX
-11. **Strip:** [KNOB1] is TIME: / the echo time.
+12. **Strip top:** There: DLY 6/7, / the echo's own page.
+    - **Wait:** 3 seconds
+13. **Strip:** [KNOB1], TIME: / a shorter echo.
     - **Do:** turn KNOB 1 left 1
     - **Page:** DELAY
-12. **Strip:** [KNOB2] is FDBK: / more repeats.
+14. **Strip:** [KNOB2], FDBK: / more repeats.
     - **Do:** turn KNOB 2 right 5
     - **Page:** DELAY
-13. **Card:** One more trick: a throw. // Hold [FX] and [OCT+]: / everything echoes / while you hold.
+15. **Card:** One more trick: a throw. // Hold [FX] and [OCT+]: / everything echoes / while you hold.
     - **OCT+:** Next
-14. **Strip:** Hold [FX] + hold [OCT+].
+16. **Strip:** Hold [FX] + hold [OCT+].
     - **Do:** hold FX, press OCT+
-15. **Strip:** Press [HOME].
+17. **Strip:** Press [HOME].
     - **Do:** press HOME
     - **Until:** page is TRACKS
-16. **Strip:** Press [PLAY] to stop.
+18. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-17. **Card:** FX page: [FX]. / Echo: DLY, [KNOB3]. / Reverb: REV, [KNOB4]. // A little goes a long way.
+19. **Card:** FX page: [FX]. / Echo: DLY, [KNOB3]. / Reverb: REV, [KNOB4]. // A little goes a long way.
     - **OCT+:** Done
 
 ## Screens
@@ -119,3 +123,13 @@ Shown whole.
 - **Step 9's card** ends `It is called DLY.` (was `DELAY`), and **the last card** reads `FX page: [FX]. / Echo: DLY,
   [KNOB3]. / Reverb: REV, [KNOB4]. // A little goes a long way.` (was `Sends page: [FX]. / Echo: [KNOB3]. / ...`).
 - Still 17 steps.
+
+2026-11-29, on the real FM-1, the second round.
+
+- **The corner never seen** ("as soon as you press fx there is a strip over the bottom"; "the user never sees what
+  they are being asked to look for"): the step ended on the page and the next strip, at the bottom, covered the
+  corner at once. Each page now gets three seconds with a strip at the top and the corner in view: `There: the
+  corner says / FX 1/7, the FX page.` and `There: DLY 6/7, / the echo's own page.`
+- **The echo's TIME** ("doesn't say left or right ... it doesn't say what to do"): `[KNOB1], TIME: / a shorter
+  echo.`, with the turn icon; and `[KNOB2], FDBK: / more repeats.` to match. 19 steps, were 17. "Yes, all of it."
+

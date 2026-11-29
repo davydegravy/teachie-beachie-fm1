@@ -238,6 +238,12 @@ Keys: a note's name from `F3` to `G5`, `box 1` to `box 16` for the white keys fr
   brought STEP to 4: a blinking key always means "press this". A knob has no light. Off the piano roll the Do's keys
   blink at once.
 
+**A knob's frame shows which way to turn it** (2026-11-29). Nothing to write for it either: when a lesson is read
+(`tutorial/tp/lesson.py`, `turn_icons`), every `[KNOB1]` to `[KNOB4]`, `[SELECT]`, `[ALGORITHM]` and `[PRESETS]` on a
+card, strip or hint gets a round arrow inside its frame: clockwise or counter-clockwise when its step turns that knob
+one way only (by its Do, else its Robot), "either way" everywhere else (a card above all). So the words need not say
+"right" or "left", and should not. The arrow makes the name wider: measure the line with `tutorial/check.py`.
+
 **The framed names answer the controls.** Nothing to write for it: the FM-1 does it for every card, strip and hint.
 
 - **A button or a key** (`[SAVE]`, `[5]`, `[KEY 5]`, `[BLACK 2]`): its frame is filled, the letters in the paper's

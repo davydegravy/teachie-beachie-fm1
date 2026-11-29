@@ -17,7 +17,7 @@
 3. **Strip:** Press [PLAY]. / Bass and drums, / underwater.
    - **Do:** press PLAY
    - **Until:** playing
-4. **Strip top:** [FX] and [KNOB1] right / until FILTER says OFF.
+4. **Strip top:** [FX] and [KNOB1] until / FILTER says OFF.
    - **Do:** hold FX, turn KNOB 1 right 3
    - **Until:** master filter is 0
    - **Hint:** Hold [FX]. FILTER is / the first dial below.
@@ -80,3 +80,5 @@ with [GLO] held work as before. One name is 3.4.2's now. Shown whole ("Yes, all 
   adds / a little at a time. / A drop is when / it all arrives. // Taking tracks away can / be just as powerful / as
   adding them.` since the card review of 2026-11-22.
 - Still 15 steps.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): `[FX] and [KNOB1] until / FILTER says OFF.`, as lesson 20's. "Yes, all of them."

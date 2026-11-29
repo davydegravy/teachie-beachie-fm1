@@ -17,7 +17,7 @@
    - **Do:** press SEL
    - **Until:** page is KEY
    - **Hint:** Press [SEL] until the / bottom corner says / SEL 1/2.
-4. **Strip top:** [KNOB4]: one click right. / CHORD says TRIAD.
+4. **Strip top:** [KNOB4]: one click. / CHORD says TRIAD.
    - **Do:** turn KNOB 4 right 1
    - **Page:** KEY
 5. **Strip:** One key, one chord. Play the blinking keys.
@@ -34,6 +34,7 @@
    - **Do:** press REC
    - **Until:** recording
 10. **Strip:** Play the four chords, one each bar.
+    - **Do:** tap C4 A4 E4 B4
     - **Follow:** C4 A4 E4 B4
     - **Until:** chords has 12 notes or more
     - **Robot:** tap C4, wait 1.5, tap A4, wait 1.5, tap E4, wait 1.5, tap B4
@@ -86,3 +87,5 @@ at the recording step. The page has no tiles. Two strips and a card, shown as To
   full view (lesson 11's notes say how that was found).
 - **Step 16, the last card:** `[SEL], then [KNOB4]: / one-finger chords. // ...` (was `[KNOB3]`).
 - With these the four keys record A minor, F, C and G, one a bar, as the lesson says.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): `[KNOB4]: one click. / CHORD says TRIAD.`; and the four chords' step has a Do (the four keys), so the FM-1 can offer to do it when a learner is stuck. "Yes, all of them."

@@ -14,6 +14,11 @@
 # names one by a word (tutorial/tp/lesson.py, words()), and its width is measured as any letter's is.
 #   @   a black key (SLOOP 3.4.2's drum grid picks a drum with one): [BLACK 2] in a lesson file is drawn as this
 #       picture and 2 in a frame, the second black key from the left
+#   }   a knob turned clockwise, {   counter-clockwise, |   either way (2026-11-29): a round arrow, as high as a
+#       capital, its head at the top (the "either way" one open at the bottom, a head at each side, pointing down).
+#       A lesson file never writes them: tutorial/tp/lesson.py (turn_icons) puts one in every knob's frame, the way
+#       its step turns that knob ([KNOB1 }]), and the FM-1 reads the name in the frame without it (fw/main.c,
+#       guide_ctl). A picture taller than a capital (an arrowhead reaching out) is centred on the capitals' height.
 #
 # The file: "TPF1", then for each font a u16 (where its block starts), then the blocks. A block: n, asc, height, cap,
 # cap_top, bpp (one byte each), n glyphs of 8 bytes (w, h, x, y, adv, 0, u16 off: app/gfx.h's gfx_glyph), the bits.
@@ -37,7 +42,48 @@ def black_key(cap):
     d.rounded_rectangle((x0 * SS, 0, (x0 + bw) * SS - 1, bh * SS - 1), radius=round(cap * SS * 0.07), fill=255)      # the black key
     d.rectangle((x0 * SS, 0, (x0 + bw) * SS - 1, t * SS), fill=255)                                                  # (square at the top edge)
     return im.resize((w, cap), Image.BOX), w + max(2, round(cap * 0.16))
-ICONS = {"@": black_key}
+
+import math
+def turn(cap, cw):
+    """a knob's turn: a round arrow, the circle as high as a capital, clockwise (cw) or counter-clockwise; the
+    arrowhead at the top, pointing the way of the turn. The head reaches above the circle, so the picture is taller
+    than a capital by that much (its third value), and is centred on the capitals' height"""
+    w = cap + (cap % 2 == 0); t = max(2.0, cap / 6.0) * SS; r = (cap * SS - t) / 2 - 1.1 * SS
+    h = t * 2.4; up = max(0, math.ceil((r + h * 0.85 + 0.5 * SS - cap * SS / 2) / SS))
+    im = Image.new("L", (w * SS, (cap + up) * SS), 0); d = ImageDraw.Draw(im)
+    cx = w * SS / 2; cy = up * SS + cap * SS / 2
+    a0, a1 = 15, 270                                   # the arc, clockwise from a0 to a1 (0 is 3 o'clock, PIL's angles): it ends at the top
+    d.arc((cx - r - t / 2, cy - r - t / 2, cx + r + t / 2, cy + r + t / 2), a0, a1, fill=255, width=int(t))
+    e = math.radians(a1); ex, ey = cx + r * math.cos(e), cy + r * math.sin(e)      # the arc's end: the arrowhead there
+    tx, ty = -math.sin(e), math.cos(e)                 # the way clockwise goes at that end
+    nx, ny = math.cos(e), math.sin(e)
+    tip = (ex + tx * h * 0.95, ey + ty * h * 0.95)
+    d.polygon([tip, (ex + nx * h * 0.85 - tx * h * 0.1, ey + ny * h * 0.85 - ty * h * 0.1), (ex - nx * h * 0.85 - tx * h * 0.1, ey - ny * h * 0.85 - ty * h * 0.1)], fill=255)
+    if not cw: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    return im.resize((w, cap + up), Image.BOX), w + max(2, round(cap * 0.16)), up
+def either(cap):
+    """a knob that turns either way: the same circle as a turn's, open at the bottom, an arrowhead at each end level
+    with its middle, pointing down the way it turns (chosen 2026-11-29). The heads reach past the circle's sides and
+    below it: the picture is made wide and tall enough that none of them is cut, and is centred on the capitals'
+    height (its third value: how much taller than a capital it is)"""
+    t = max(2.0, cap / 6.0) * SS; r = (cap * SS - t) / 2 - 1.1 * SS; h = t * 1.9
+    a0, a1 = 185, 355                                  # the arc, clockwise from a0 over the top to a1 (0 is 3 o'clock, PIL's angles)
+    heads = []
+    for ang, sgn in ((a1, 1), (a0, -1)):               # each end: its head, pointing the way the arc runs out there (around the circle's middle at 0, 0)
+        e = math.radians(ang); ex, ey = r * math.cos(e), r * math.sin(e)
+        tx, ty = -math.sin(e) * sgn, math.cos(e) * sgn; nx, ny = math.cos(e), math.sin(e)
+        heads.append([(ex + tx * h * 0.95, ey + ty * h * 0.95), (ex + nx * h * 0.85 - tx * h * 0.1, ey + ny * h * 0.85 - ty * h * 0.1), (ex - nx * h * 0.85 - tx * h * 0.1, ey - ny * h * 0.85 - ty * h * 0.1)])
+    pts = [p for hd in heads for p in hd]
+    half = max(r + t / 2, max(abs(x) for x, _ in pts)) + 0.5 * SS                  # half the width, the heads' outer corners in
+    w = math.ceil(2 * half / SS); w += (w % 2 == 0)
+    top = -(r + t / 2) - 0.3 * SS; bot = max(r + t / 2, max(y for _, y in pts)) + 0.5 * SS
+    hgt = max(cap, math.ceil((bot - top) / SS)); extra = hgt - cap
+    im = Image.new("L", (w * SS, hgt * SS), 0); d = ImageDraw.Draw(im)
+    cx, cy = w * SS / 2, -top + (hgt * SS - (bot - top)) / 2
+    d.arc((cx - r - t / 2, cy - r - t / 2, cx + r + t / 2, cy + r + t / 2), a0, a1, fill=255, width=int(t))
+    for hd in heads: d.polygon([(cx + x, cy + y) for x, y in hd], fill=255)
+    return im.resize((w, hgt), Image.BOX), w + max(2, round(cap * 0.16)), extra
+ICONS = {"@": black_key, "}": lambda cap: turn(cap, True), "{": lambda cap: turn(cap, False), "|": either}
 
 def build(px, bpp):
     f = ImageFont.truetype(FONT, px); f.set_variation_by_axes([18, WEIGHT, 0])   # (the axes: optical size, weight, grade)
@@ -45,7 +91,8 @@ def build(px, bpp):
     hi = Image.new("L", (px * 3, px * 3), 0); ImageDraw.Draw(hi).text((px, px), "H", font=f, fill=255); hb = hi.getbbox()   # a capital: its top, its height
     for ch in CHARS:
         if ch in ICONS:                                # a picture in place of the letter, on the capitals' line
-            pic, adv = ICONS[ch](hb[3] - hb[1]); im = Image.new("L", (px * 3, px * 3), 0); im.paste(pic, (px, hb[1]))
+            got = ICONS[ch](hb[3] - hb[1]); pic, adv = got[0], got[1]; up = got[2] if len(got) > 2 else 0
+            im = Image.new("L", (px * 3, px * 3), 0); im.paste(pic, (px, hb[1] - (up + 1) // 2))   # (a picture taller than a capital: centred on the capitals)
         else:
             adv = round(f.getlength(ch))
             im = Image.new("L", (px * 3, px * 3), 0); ImageDraw.Draw(im).text((px, px), ch, font=f, fill=255)

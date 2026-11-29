@@ -17,9 +17,9 @@
 3. **Strip:** Press [PLAY]. / Straight, like a march.
    - **Do:** press PLAY
    - **Until:** playing
-4. **Strip top:** [KNOB1], SWING: to 50.
-   - **Do:** turn KNOB 1 right 3
-   - **Until:** swing above 45
+4. **Strip top:** [KNOB1] to SWING 70.
+   - **Do:** turn KNOB 1 right 35
+   - **Until:** swing above 65
    - **Page:** TRACKS
 5. **Reply:** It dances.
 6. **Strip top:** Set it by ear. / [OCT+] when done.
@@ -27,33 +27,48 @@
    - **Page:** TRACKS
 7. **Card:** Soft and hard hits / make a beat groove. // A drummer never hits / twice the same way. // If every hit is the same, / it sounds like a robot.
    - **OCT+:** Next
-8. **Strip:** Press [SEQ] for / the drum grid.
+8. **Strip:** Tap [SEQ] until the / top says DRUMS.
    - **Do:** press SEQ
    - **Until:** page is STEPS
-9. **Card:** _Loud and soft / The hat is picked. / Its hits are all soft. // [KNOB2], STEP: walks / along the boxes. / [KNOB4], LEVEL: how / hard that hit is.
+   - **Hint:** Tap [SEQ] again: / its pages take turns.
+9. **Card:** _Loud and soft / The hat is picked: / its hits are all soft. // [KNOB2], STEP: walks / along the boxes. / [KNOB4], LEVEL: how / hard that hit is.
    - **OCT+:** Next
-10. **Strip top:** [KNOB2] to STEP 4. / Then [KNOB4] to HARD.
-    - **Do:** turn KNOB 2 right 3, turn KNOB 4 right 2
+10. **Strip top:** [KNOB2] to the hat / on STEP 4, then / [KNOB4] to HARD.
+    - **Do:** turn KNOB 4 right 2
+    - **Robot:** turn KNOB 2 right 3, turn KNOB 4 right 2
     - **Until:** drums has 1 hard notes or more
     - **Hint:** STEP is the 2nd dial / below, LEVEL the 4th.
     - **Page:** STEPS
-11. **Strip top:** The same on steps / 8, 12 and 16.
-    - **Do:** turn KNOB 2 right 4, turn KNOB 4 right 2, turn KNOB 2 right 4, turn KNOB 4 right 2, turn KNOB 2 right 4, turn KNOB 4 right 2
-    - **Until:** drums has 4 hard notes or more
-    - **Hint:** [KNOB2] to the step, / then [KNOB4] to HARD. / One step at a time.
+11. **Strip top:** [KNOB2] to the hat / on STEP 8, then / [KNOB4] to HARD.
+    - **Do:** turn KNOB 4 right 2
+    - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
+    - **Until:** drums has 2 hard notes or more
+    - **Hint:** [KNOB2] until STEP / says 8. Then [KNOB4] / to HARD.
     - **Page:** STEPS
-12. **Reply:** It breathes.
-13. **Setup:** page TRACKS
-14. **Card:** Playing by hand has / soft and hard too. // Hold [OCT-] and play / a drum: soft. / Hold [OCT+]: hard.
+12. **Strip top:** [KNOB2] to the hat / on STEP 12, then / [KNOB4] to HARD.
+    - **Do:** turn KNOB 4 right 2
+    - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
+    - **Until:** drums has 3 hard notes or more
+    - **Hint:** [KNOB2] until STEP / says 12. Then [KNOB4] / to HARD.
+    - **Page:** STEPS
+13. **Strip top:** [KNOB2] to the hat / on STEP 16, then / [KNOB4] to HARD.
+    - **Do:** turn KNOB 4 right 2
+    - **Robot:** turn KNOB 2 right 4, turn KNOB 4 right 2
+    - **Until:** drums has 4 hard notes or more
+    - **Hint:** [KNOB2] until STEP / says 16. Then [KNOB4] / to HARD.
+    - **Page:** STEPS
+14. **Reply:** It breathes.
+15. **Setup:** page TRACKS
+16. **Card:** Playing by hand has / soft and hard too. // Hold [OCT-] and play / a drum: soft. / Hold [OCT+]: hard.
     - **OCT+:** Next
-15. **Strip:** Hold [OCT-], play [3].
+17. **Strip:** Hold [OCT-], play [3].
     - **Do:** hold OCT-, tap box 3
-16. **Strip:** Now hold [OCT+], / play it again.
+18. **Strip:** Now hold [OCT+], / play it again.
     - **Do:** hold OCT+, tap box 3
-17. **Strip:** Press [PLAY] to stop.
+19. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-18. **Card:** _Swing and groove / Swing: [KNOB1] on / the TRACKS page. / Loud or soft box: / [KNOB2], then [KNOB4]. / Soft hit: hold [OCT-]. / Hard hit: hold [OCT+].
+20. **Card:** _Swing and groove / Swing: [KNOB1] on / the TRACKS page. / Pick a box: [KNOB2]. / Its LEVEL: [KNOB4]. / Soft hit: hold [OCT-]. / Hard hit: hold [OCT+].
     - **OCT+:** Done
 
 ## Screens
@@ -95,3 +110,18 @@ longer the way. The swing half keeps its words. Shown whole ("Yes, all of it").
   boxes. Their card and strips keep their words.
 - **The last card:** `Loud or soft box: / [KNOB2], then [KNOB4].` (was `[SEQ] + a box, [KNOB2].`).
 - Still 18 steps.
+
+2026-11-29, on the real FM-1, the second round.
+
+- **Swing you can hear** ("Swing needs to be more compelling I can barely hear the difference"): a click moves SWING
+  by 2, and the lesson stopped at 45. Now `[KNOB1] to SWING 70.`, done past 65 (heard as sound files: straight, 50,
+  75).
+- **One step per hit, the hat named each time** ("when you get to step 4 the directional button is not complete it
+  wants you to go to step 8 ... we should do it one at a time with the user for each time. I can't advance this step
+  on my own. Im not even sure what type of drum I am supposed to be doing this on"): `[KNOB2] to the hat / on STEP 4,
+  then / [KNOB4] to HARD.`, and so for 8, 12 and 16, each hint naming its step. [KNOB2]'s turn is in `Robot:`, so its
+  frame stays plain on the STEP dial (as lesson 8's).
+- **The drum grid** as in lesson 6: `Tap [SEQ] until the / top says DRUMS.`
+- **The cheat sheet, seven lines with the icons:** `Pick a box: [KNOB2]. / Its LEVEL: [KNOB4].` ("Thats better").
+  20 steps, were 18. "Yes, all of it."
+

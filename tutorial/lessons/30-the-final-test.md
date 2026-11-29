@@ -29,19 +29,23 @@
 7. **Card:** _Make a song / Hold [SAVE], then tap: / [1] to [8]: that pattern. / Hold it: save into it. / Keys in a row: a chain. / [14]: record. [13]: play. / SONG page: [SAVE].
    - **OCT-:** Back → go to 6
    - **OCT+:** Next
-8. **Card:** When your song is done, / save it: [SAVE] twice, / then [KNOB1]. // The corner of the / screen reminds you.
+8. **Card:** When your song is done, / save it: [SAVE] twice, / then [KNOB1]. // The corner reminds you. / Lost? [HOME] goes back.
    - **OCT+:** Start
 9. **Strip corner:** [SAVE] x2
-   - **Until:** says only PROJECT SAVED
-   - **Robot:** press SEQ, tap A3, tap A3, press HOME, turn ALGORITHM right 1, press SEQ, tap A4, press HOME, turn ALGORITHM right 1, press SEQ, tap C5, press HOME, turn ALGORITHM right 2, press SEQ, tap box 1 5 9 13, press HOME, hold SAVE, hold box 2, wait 2.2, let go, wait 2, hold SAVE, hold box 3, wait 2.2, let go, wait 2, press SAVE, wait 0.8, turn KNOB 4 right 3, wait 0.3, press SAVE, wait 0.6, turn KNOB 1 right 1, wait 1.5
-10. **Card:** Is your song finished? // The goal: 3 patterns, / 4 tracks, some effects, / and 3 patterns in a row. // You decide.
+   - **Until:** page is PROJECT
+   - **Robot:** press SEQ, tap A3, tap A3, press HOME, turn ALGORITHM right 1, press SEQ, tap A4, press HOME, turn ALGORITHM right 1, press SEQ, tap C5, press HOME, turn ALGORITHM right 2, press SEQ, tap box 1 5 9 13, press HOME, hold SAVE, hold box 2, wait 2.2, let go, wait 2, hold SAVE, hold box 3, wait 2.2, let go, wait 2, press SAVE, wait 0.8, turn KNOB 4 right 3, wait 0.3, press SAVE, wait 0.6
+10. **Strip top:** Turn [KNOB1]: SAVE.
+    - **Do:** turn KNOB 1 right 1
+    - **Until:** says only PROJECT SAVED
+    - **Hint:** [KNOB1]: one click.
+11. **Card:** Is your song finished? // The goal: 3 patterns, / 4 tracks, some effects, / and 3 patterns in a row. // You decide.
     - **OCT-:** Not yet → go to 3
     - **OCT+:** Yes
-11. **Setup:** page TRACKS; song mode on; play
-12. **Strip:** Your song. / [OCT+] when it's done.
+12. **Setup:** page TRACKS; song mode on; play
+13. **Strip:** Your song. / [OCT+] when it's done.
     - **OCT+:** Done
-13. **Setup:** stop
-14. **Card:** The course is done. // Now you can make / a song from nothing, / on your own. // The FM-1 is yours now.
+14. **Setup:** stop
+15. **Card:** The course is done. // Now you can make / a song from nothing, / on your own. // The FM-1 is yours now.
     - **OCT+:** Done
 
 ## Screens
@@ -139,3 +143,17 @@ whole, then one card reworked.
   key. / Copy: [SAVE], hold a key. / SONG page: [SAVE]. / Chain: [15]. / Record a song: [14]. / Play the song: [13].`).
 - The lesson goes to the tracks page before it plays the finished song. The robot makes its test song with 3.4.2's
   moves. Still 14 steps.
+
+2026-11-29, on the real FM-1, the second round ("I am used to the method where you hold down save and then k1 k2 k3
+k4 etc stop copy one pattern to the next. I'm having trouble doing that because the card keeps coming up and asking
+me if I am done. It keeps putting me into the page where you can write the pattern down with the knobs I don't know
+how to get out of that.").
+
+- **The free step no longer ends at a pattern's save:** on SLOOP 3.4.2 saving into a pattern saves the project too,
+  so `says only PROJECT SAVED` came with every pattern saved. It now ends at the PROJECT page (`page is PROJECT`),
+  and a step of its own saves: `Turn [KNOB1]: SAVE.`, its hint `[KNOB1]: one click.`
+- **The way back from any page:** `The corner reminds you. / Lost? [HOME] goes back.` (the SONG page is what [SAVE]
+  tapped opens).
+- In 3.4.2 [SAVE] held with several keys tapped is a chain; a pattern is copied by saving into another (the "Make a
+  song" card's `Hold it: save into it.`). 15 steps, were 14. "Yes, all of it."
+

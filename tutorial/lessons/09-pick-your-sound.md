@@ -41,7 +41,7 @@
     - **OCT+:** This one
     - **Page:** SOUNDS
     - **Robot:** tap box 2
-12. **Strip:** [KNOB4] right: / now a favorite.
+12. **Strip:** [KNOB4], one click: / now a favorite.
     - **Do:** turn KNOB 4 right 1
     - **Until:** says FAV
     - **Page:** SOUNDS
@@ -55,7 +55,7 @@
 16. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
-17. **Card:** [PRESETS] steps through / different sounds. / Tap [EDIT] several times / for the SOUNDS page. / It shows a whole family. / [KNOB4] keeps / a favorite.
+17. **Card:** [PRESETS]: other sounds. / Tap [EDIT] several times / for the SOUNDS page. / It shows a whole family. / [KNOB4] keeps a favorite.
     - **OCT+:** Done
 
 ## Screens
@@ -96,3 +96,5 @@ The lesson's cards and strips in order, from the robot's run on the simulated FM
 - Nothing in this lesson touches what SLOOP 3.4.2 changed: it plays through both ways as it is, and the SOUNDS page
   looks and works as before. How many taps of [EDIT] reach SOUNDS depends on the sound (four or five pages come before
   it), which is why step 8 says `until you see / sound names` and counts nothing.
+
+2026-11-29, the turn icons in every knob's frame (added when the lesson is read): the favourite's strip `[KNOB4], one click: / now a favorite.`; the card, seven lines with the icons: `[PRESETS]: other sounds.` and `[KNOB4] keeps a favorite.`. "Yes, all of them."

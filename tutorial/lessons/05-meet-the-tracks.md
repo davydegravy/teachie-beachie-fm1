@@ -2,8 +2,8 @@
 
 - **Part:** 1, your first beat
 - **The idea:** each track plays its own instrument, and you can silence any of them.
-- **The learner does:** mutes each track in turn to hear what it adds, solos the drums, then plays along on the
-  lead track.
+- **The learner does:** mutes each track in turn to hear what it adds, solos the drums, then plays three notes
+  on the lead track.
 - **Got it when:** they can say what each of the five tracks does in the song.
 - **Song:** HOUSE ONE, section C, all four bars.
 - **Style in the end:** hip-hop
@@ -53,8 +53,9 @@
 15. **Strip:** Turn [ALGORITHM] to track 2, the lead.
     - **Do:** turn ALGORITHM right 1
     - **Until:** track is lead
-16. **Strip:** Play along on the keys. / [OCT+] when done.
-    - **OCT+:** Done
+16. **Strip:** Your keys play the lead. / Play [5], [6] and [7].
+    - **Do:** tap box 5 6 7
+    - **Until:** played 3 keys
 17. **Strip:** Press [PLAY] to stop.
     - **Do:** press PLAY
     - **Until:** stopped
@@ -93,3 +94,10 @@ and the mutes and solos work as before; the lesson plays through both ways as it
 - **The drums drowned the band here** ("the drum dominates and I can barely hear the bass"; "I can't hear the keys at
   all"): SLOOP 3.4.2's kits are about 12 dB louder against its other sounds. The song's drums went from level 104 to
   31 (`tutorial/songs/house-one.json`; `tutorial/NOTES.md`, 2026-11-27, item 5).
+
+2026-11-29, on the real FM-1 (the trial on SLOOP 3.4.2).
+
+- **The play-along step had no job** ("I don't like the play along. People don't know what to do on this step, why
+  are we telling them to play along?"). Now `Your keys play the lead. / Play [5], [6] and [7].`, its keys blinking,
+  done at three keys played; with something to do, the FM-1 can also offer to do it ("Yes, all of it").
+- [ALGORITHM] in step 15 has its turn icon.

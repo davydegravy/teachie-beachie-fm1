@@ -1094,7 +1094,10 @@ the real FM-1". In short:
 
 - **SLOOP 3.4.2's drum kits are about 12 dB louder** against its other sounds than 3.3.7's (measured on the
   simulated FM-1 of each version, each track alone). The song's drums went from level 104 to 31, and lesson 14's
-  own from 100 to 30. No firmware.
+  own from 100 to 30. No firmware. SLOOP made the kits 3 times as loud on purpose in 3.4.0 and divides the drum
+  level of an older project by 3 when it opens one (`app/project.c`); the lessons write their song's levels
+  directly, so ours was not brought along. A thing for the next move's list: what SLOOP changes in a project as it
+  opens an old one, the lessons' song needs by hand.
 - **The drum grid crackles on 3.4.2,** and not on the main screen: SLOOP's own, repaired in 3.4.4 (the section
   above). The trial is not to go out on 3.4.2.
 - **A knob's frame that counts clicks is wrong on a real knob** where the knob moves a cursor (lesson 8's STEP
