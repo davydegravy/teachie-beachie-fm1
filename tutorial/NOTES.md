@@ -2101,6 +2101,24 @@ commented on one at a time", with "a clockwise and counter clockwise font icon" 
 - **Still to do before release:** the knob's frame following the STEP dial (firmware); a step with no Do offering
   at least to move on (firmware); the full checks; then the course's author through it all again on their FM-1.
 
+## 2026-11-29: the third round on the real FM-1 (commit `cc6ea53`)
+
+The course's author installed the firmware and lessons of `cc6ea53` from the local page and is going through them.
+Notes as they come; nothing changed yet.
+
+1. **Lesson 4, step 15, `Turn [PRESETS] one click. / A new drum kit.`** ("click is wrapping"): with the turn icon the
+   first line is 229 px and wraps. Measured to fit: `[PRESETS], one click: / a new drum kit.` (191 px).
+2. **Lesson 17, `Faster: hold [ARP], / turn [KNOB1].`** ("do you need to hold arp [5] and the knob?"). No: with [ARP]
+   held, [KNOB1] sets the roll's speed whatever else is held (`fw/main.c`, the ROLL layer); [5] held too lets the
+   roll be heard speeding up. The strip comes right after `Hold [ARP], hold [5]`, so it reads as if [5] were still
+   needed. To say so in the strip.
+3. **Lesson 17: the fill and the roll write nothing, and the lesson must say so** ("for the fill and the drum roll
+   these are just temporary they never write to the sequencer?"; "we need to say they are temporary and don't write
+   to the boxes, that was what was so confusing to me, I thought I was doing it wrong because it wasn't writing to
+   the boxes"). Both only play (the roll is written only with REC on, which the lesson never uses).
+   The fill card: `It only plays: nothing / is written in the boxes.` added as a thought of its own ("I like the
+   suggestion for the fill card"). The roll card's last line, after "I don't like It writes no boxes either": `It only plays, like the fill.`
+
 ## To do next
 
 The order of work is in `PLAN.md`, section 13.
