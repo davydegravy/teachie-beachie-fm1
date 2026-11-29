@@ -18,7 +18,7 @@ import mkcourse                                          # (tools/mkcourse.py: t
 TP_VERSION = "0.2"
 PAGE = "https://davydegravy.github.io/teachie-beachie-fm1/"   # where GitHub Pages serves docs/ of main: for search engines and link previews
 COUNTER = "teachiebeachie"   # GoatCounter's site code (its address is CODE.goatcounter.com): visits, installs and lessons sent counted; "" counts nothing
-GOOGLE_VERIFY = ""    # Google Search Console's verification code for the page, "" none
+GOOGLE_VERIFY = "mZYUYP5fG5a_k2BRipwNVD2dK45-sv5BWDoRkb3FX6A"    # Google Search Console's verification code for the page, "" none
 HOME = "https://github.com/davydegravy/teachie-beachie-fm1"
 
 path = sys.argv[1]
