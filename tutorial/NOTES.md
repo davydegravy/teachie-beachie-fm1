@@ -2121,9 +2121,26 @@ Notes as they come; nothing changed yet.
 4. **Lesson 28, [KNOB2]'s frame empty on the drum grid** ("really confusing it feels very broken"): its clicks given
    back to the four hit steps' Do, so the frame fills to each step. Made the same day ("Yes, keep it").
 
+## 2026-11-30: a Mac where the page did not find the FM-1
+
+A tester from the Reddit post, on a Mac with two FM-1s, installed Teachie Beachie but could not send the lessons. The
+page waited, then said "No FM-1 running Teachie Beachie was found" (twice in "Technical details"), and the FM-1 showed
+its own "The computer did not answer" card. The live page worked for others: GoatCounter had counted 9 installs and
+8 lessons sent.
+
+- **The likely cause:** macOS keeps the name a USB MIDI device had the first time it was seen (sloop3-fm1 issue 2).
+  An FM-1 that ran another firmware on that Mac can show under that firmware's name, and the page only asked the
+  ports named like an FM-1 (`SLOOP`, `Felucca`, `CRITICAL`, `FM-1`). Not confirmed yet: the tester was asked what
+  MIDI Studio calls it.
+- **The change** (`web/teachie_lessons.js`, `tpFind`): the ports named like an FM-1 first, then every other port,
+  asked once (ED_GUIDE 6, 400 ms) with its input of the same name. Only Teachie Beachie answers, and a loopback
+  port's echo of the question is passed over. When nothing answers, "Technical details" lists the MIDI ports the
+  browser sees. `tests/lessons_sim.js`: an FM-1 named "Clipper", behind an IAC loopback port, is found; with nothing
+  answering, the ports are listed. Both checks fail on the page before the change.
+
 ## To do next
 
 The order of work is in `PLAN.md`, section 13.
 
 - **2026-11-28:** update this FM-1 to the latest m-bootloader (it has 2.4) and M-Flasher.
-- **2026-11-28:** count installs from the install page.
+- **2026-11-28:** count installs from the install page. Done 2026-11-29: GoatCounter counts visits, installs and lessons sent.

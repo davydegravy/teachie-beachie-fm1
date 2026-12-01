@@ -54,15 +54,25 @@ async function tpJob(raw) {
     try { return await tpAsk(TP_SAMPLE, raw); } catch (e) { if (e.code !== 2 || Date.now() > end) throw e; await tpSleep(50); }
   }
 }
-/* the FM-1 that runs Teachie Beachie: 1 found (TP.out, TP.inp), 0 none, -1 a FM-1 answers but knows no course */
+/* the FM-1 that runs Teachie Beachie: 1 found (TP.out, TP.inp), 0 none, -1 a FM-1 answers but knows no course.
+ * First the ports named like a FM-1; then (2026-11-30) every other port, asked once, with its input of the same name:
+ * a Mac can keep the name an earlier firmware gave the FM-1's USB (sloop3-fm1 issue 2), and only Teachie Beachie
+ * answers this question (an answer that is only the question come back, as a loopback port gives, is passed over) */
 async function tpFind() {
-  const on = p => TP_FM1.test(p.name) && !UPD.test(p.name) && p.state !== 'disconnected';
-  const ins = [...midi.inputs.values()].filter(on); let other = false;
-  for (const o of [...midi.outputs.values()].filter(on)) {
-    const i = ins.find(x => x.name === o.name) || ins[0]; if (!i) continue;
+  const live = p => !UPD.test(p.name) && p.state !== 'disconnected', named = p => TP_FM1.test(p.name);
+  const ins = [...midi.inputs.values()].filter(live), outs = [...midi.outputs.values()].filter(live); let other = false;
+  for (const o of [...outs.filter(named), ...outs.filter(p => !named(p))]) {
+    const nm = named(o), i = ins.find(x => x.name === o.name) || (nm && ins.filter(named)[0]); if (!i) continue;
     if (TP.inp && TP.inp !== i) TP.inp.onmidimessage = null;
     TP.out = o; TP.inp = i; i.onmidimessage = tpIn;
-    try { await tpCourse(); return 1; } catch (e) { if (e.code) other = true; }
+    try {
+      if (nm) await tpCourse();
+      else {
+        const b = await tpAsk(TP_GUIDE, [6], 400); if (b[0] !== 6 || b.length < 5) throw new Error('no answer');
+        log('The FM-1 was found as "' + o.name + '", the name this computer keeps for it.');
+      }
+      return 1;
+    } catch (e) { if (e.code) other = true; }
   }
   if (TP.inp) TP.inp.onmidimessage = null;
   TP.out = TP.inp = null;
@@ -98,6 +108,8 @@ async function tpSend(slot) {
     show('tpWait', false);
     if (found <= 0) {
       const menu = [...midi.outputs.values()].some(p => UPD.test(p.name) && p.state !== 'disconnected');
+      const names = m => [...m.values()].map(p => '"' + p.name + '"' + (p.state === 'disconnected' ? ' (unplugged)' : '')).join(', ') || 'none';
+      log('MIDI ports this browser sees: out ' + names(midi.outputs) + '; in ' + names(midi.inputs) + '.');   /* (for "Technical details": a FM-1 under another name) */
       if (found < 0) problem('tpErr', 'This FM-1 runs SLOOP 3 without Teachie Beachie.', 'Install Teachie Beachie first (steps 1 to 5), then send the lessons.');
       else if (menu) problem('tpErr', 'The FM-1 is still in MIDI MODE.', 'Switch it off, then on without holding PLAY, and click Send the lessons again.');
       else problem('tpErr', 'No FM-1 running Teachie Beachie was found.', 'Switch it on without holding PLAY, plug it straight into the computer, close other music apps, and click Send the lessons again.');

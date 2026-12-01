@@ -158,6 +158,13 @@ const said = (p, re) => p.logs.some(l => re.test(l));
   check(p.shown('tpErr') && !p.shown('tpDone') && said(p, /does not find them/), 'an older Teachie Beachie: said');
   d = fm1({ silent: true }); p = open({ 'SLOOP 3': d, 'Felucca': fm1() }); p.api.TP.patience = 300; await p.send();
   check(p.shown('tpDone'), 'two FM-1s, one silent: the one that answers');
+  /* (2026-11-30) a Mac that keeps an earlier firmware's name for the FM-1 (sloop3-fm1 issue 2): found by its answer,
+   * past a loopback port that gives the question back; and when nothing answers, the ports named in the log */
+  const loop = { rx: m => loop.toPage(m) };
+  d = fm1(); p = open({ 'IAC Driver Bus 1': loop, 'Clipper': d }); p.api.TP.patience = 300; await p.send();
+  check(p.shown('tpDone') && d.written[3] && same(d.written[3].data, PACK) && said(p, /found as "Clipper"/), 'a FM-1 under another name: found by its answer, past a loopback port');
+  p = open({ 'IAC Driver Bus 1': { rx() {} } }); p.api.TP.patience = 300; await p.send();
+  check(p.shown('tpErr') && said(p, /No FM-1 running Teachie Beachie/) && said(p, /ports this browser sees: out "IAC Driver Bus 1"; in "IAC Driver Bus 1"/), 'nothing answers: the ports named in the log');
 
   /* 5. the lessons alone: the last step opened from the first */
   p = open({ 'SLOOP 3': fm1() });

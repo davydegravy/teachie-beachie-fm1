@@ -4,9 +4,9 @@ A draft, for the course's author to post from their own account on SLOOP 3's tra
 (<https://github.com/isod89/sloop3-fm1/issues>). Nothing has been posted. SLOOP's author does not merge pull
 requests; he fixes what issues report, in his own release. So the change is given in the issue itself.
 
-**Before posting:** fill in the two results under "Tested" (or say plainly which one is still missing). The newer
-screen can be looked at when one of the ordered FM-1s arrives, late December 2026 (`tutorial/upgrade/decisions.md`,
-decision 8).
+Ready to post (2026-11-29): SLOOP 3.4.4 still sends none of these settings (its `hal/fm1/board.c` is 3.4.2's), and
+SLOOP 3's tracker had no issue about the colors. "Tested" is in the author's own words: the newer screen could not
+be tried here.
 
 ---
 
@@ -19,11 +19,11 @@ On newer FM-1s the colors are faded on SLOOP 3, as reported for SLOOP 2.8 in
 and NORM look the same. On M-VAVE's own firmware (V15, V16) the same unit looks right.
 
 **Why.** M-VAVE's firmware sets the panel's voltages, VCOM and gamma at start-up, with one table, the same in V15 and
-V16 and sent to every FM-1. SLOOP 3's `lcd_init()` (`hal/fm1/board.c`, the same from 3.3.7 to 3.4.2) sends reset,
+V16 and sent to every FM-1. SLOOP 3's `lcd_init()` (`hal/fm1/board.c`, the same from 3.3.7 to 3.4.4) sends reset,
 sleep out, the pixel format, MADCTL, inversion on, normal mode and display on, and leaves those settings at the
 ST7789V's reset values. The original panels look right that way; the newer ones do not.
 
-**The table,** as #269 gives it (COLMOD `55`, MADCTL `00` and INVON are already SLOOP's):
+**The table,** as isod89/sloop-fm1#269 gives it (COLMOD `55`, MADCTL `00` and INVON are already SLOOP's):
 
 | Register | | Values |
 |---|---|---|
@@ -42,8 +42,7 @@ ST7789V's reset values. The original panels look right that way; the newer ones 
 **Why it should be safe on every FM-1:** it is what M-VAVE's own firmware sends to all of them, old and new. It is
 sent once at start-up, before display on. It touches neither the flash nor a project.
 
-**The change,** in `hal/fm1/board.c`, as it is in Teachie Beachie's fork of SLOOP 3.4.2 (a table and one loop,
-between normal mode `13` and the clearing of the screen):
+**The change,** in `hal/fm1/board.c` (a table and one loop, between normal mode `13` and the clearing of the screen):
 
 ```c
 /* The panel's voltages, VCOM and gamma, as M-VAVE's own firmware (V15, V16) sets them at the start on every FM-1.
@@ -72,13 +71,9 @@ and in `lcd_init()`, after `lcd_cmd(0x21); lcd_cmd(0x13);`:
 **What it costs** in SLOOP 3.4.2's build: 88 bytes of the flash before the sample bank and 128 bytes of RAM (the file
 runs from RAM).
 
-**Tested:**
+**Tested:** I patched this for a different app, but I do not have an FM-1 with the newer screen, so I wasn't able to
+test it.
 
-- The commands `lcd_init()` sends were recorded on a computer (the file compiled with the chip's registers replaced
-  by a recorder): SLOOP's own commands, then the eleven registers with the values above, then the screen cleared
-  and display on.
-- On an FM-1 with the original panel: _to fill in: nothing changes._
-- On an FM-1 with a newer panel: _to fill in: the colors look right._
-
-**Credit:** the report and the table are from sloop-fm1#269; its author tested the same table on their newer unit, on
-SLOOP 2.8.5 ([Tragiciy/sloop-fm1@73f00ee](https://github.com/Tragiciy/sloop-fm1/commit/73f00ee270fde8c08bd924e16cb20628abe0ce95)).
+**Credit:** the report and the table are from isod89/sloop-fm1#269; its author tested the same table on their newer unit, on
+SLOOP 2.8.5 ([Tragiciy/sloop-fm1@73f00ee](https://github.com/Tragiciy/sloop-fm1/commit/73f00ee270fde8c08bd924e16cb20628abe0ce95)),
+and a second user confirmed it on another unit in the same issue.
