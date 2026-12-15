@@ -1,5 +1,7 @@
 # Teachie Beachie
 
+For FM-1 lessons, I recommend [TATER for SLOOP 2.8.5](https://davydegravy.github.io/tater-sloop2/webapp/installer/) or [TATER for CoralFlower 8.0.1](https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/).
+
 <img src="assets/logo/teachie-beachie-page.png" alt="The Teachie Beachie logo: the name over a sunset on the sea, in a round sticker" width="180">
 
 **Thirty lessons that teach the M-VAVE FM-1, on the FM-1 itself.** Built on

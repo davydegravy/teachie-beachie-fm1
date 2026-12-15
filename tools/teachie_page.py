@@ -151,6 +151,8 @@ code{background:var(--panel2);color:var(--ink)}
 kbd{background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:4px;font-family:"TB Sans",system-ui,sans-serif;font-weight:600;padding:0 5px}
 .dim{color:var(--dim)}
 .badge.beta{background:var(--ink);color:var(--paper)}.badge.ver{background:var(--panel);color:var(--ink);border-color:var(--line2)}
+.tp-tater{margin:0;padding:16px 0;border-bottom:1px solid var(--line);text-wrap:balance}
+.tp-tater a{font-weight:600}
 /* the top: the logo, the title, a few words, the checks */
 .hero{display:block;width:auto;max-width:none;margin:0;padding:44px 0 10px;text-align:left}
 .hero .badge,.hero .facts,.hero .shot{display:none}
@@ -407,6 +409,13 @@ if COUNTER:
     else: missed.append("the sentence on privacy, to say visits are counted")
 
 if re.search(r"SLOOP 2\.8", re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", t, flags=re.S)): missed.append("a mention of SLOOP 2.8 in the page's words (none should be left)")
+
+# Add the TATER links after checking Teachie Beachie's own instructions for old SLOOP 2.8 advice.
+top = '<main class="wrap" id="top">'
+if t.count(top) != 1: sys.exit("teachie_page: could not place the TATER links above the introduction")
+t = t.replace(top, top + '\n<p class="tp-tater">For FM&#8209;1 lessons, I recommend '
+              '<a href="https://davydegravy.github.io/tater-sloop2/webapp/installer/">TATER for SLOOP 2.8.5</a> or '
+              '<a href="https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/">TATER for CoralFlower 8.0.1</a>.</p>')
 open(path, "w", encoding="utf-8").write(t)
 for s in missed: print("teachie_page: not found (SLOOP reworded it?):", s, file=sys.stderr)
 credited = "built on <b>SLOOP 3</b>" in t
